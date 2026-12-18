@@ -1,0 +1,1042 @@
+Influencer_ID,Platform,Date,URL,Caption,Reach,Likes,Comments
+1,YouTube,2026-03-19,https://example.com/p/1/0,Smart Home Hub #SpringRefresh #ad,12475,720,74
+2,Twitter,2026-10-16,https://example.com/p/2/1,Makeup Essentials #FestivePush #ad,31341,1493,172
+3,YouTube,2026-06-24,https://example.com/p/3/2,Healthy Snacks #SummerSale #ad,10092,961,111
+3,YouTube,2026-06-15,https://example.com/p/3/3,Healthy Snacks #SummerSale #ad,12434,738,30
+3,YouTube,2026-11-05,https://example.com/p/3/4,Gourmet Box #FestivePush #ad,26387,1449,82
+3,YouTube,2026-10-10,https://example.com/p/3/5,Gourmet Box #FestivePush #ad,19390,1679,128
+3,YouTube,2026-11-13,https://example.com/p/3/6,Gourmet Box #FestivePush #ad,9014,793,55
+3,YouTube,2026-10-10,https://example.com/p/3/7,Gourmet Box #FestivePush #ad,25205,1365,64
+4,Instagram,2026-07-02,https://example.com/p/4/8,Yoga Mat #SummerSale #ad,5000,224,16
+4,Instagram,2026-05-24,https://example.com/p/4/9,Yoga Mat #SummerSale #ad,6337,357,39
+4,Instagram,2026-07-02,https://example.com/p/4/10,Yoga Mat #SummerSale #ad,7052,287,11
+4,Instagram,2026-05-17,https://example.com/p/4/11,Yoga Mat #SummerSale #ad,9609,318,16
+5,YouTube,2026-06-13,https://example.com/p/5/12,Smart Home Hub #SummerSale #ad,11857,639,46
+5,YouTube,2026-05-30,https://example.com/p/5/13,Smart Home Hub #SummerSale #ad,13757,728,35
+5,YouTube,2026-11-12,https://example.com/p/5/14,Smart Home Hub #FestivePush #ad,16513,715,60
+5,YouTube,2026-10-07,https://example.com/p/5/15,Smart Home Hub #FestivePush #ad,9944,535,63
+6,Instagram,2026-05-28,https://example.com/p/6/16,Makeup Essentials #SummerSale #ad,4724,300,29
+6,Instagram,2026-06-25,https://example.com/p/6/17,Makeup Essentials #SummerSale #ad,4424,296,18
+7,Instagram,2026-10-08,https://example.com/p/7/18,Smart Home Hub #FestivePush #ad,37396,5482,483
+7,Instagram,2026-10-10,https://example.com/p/7/19,Smart Home Hub #FestivePush #ad,12543,1239,64
+7,Instagram,2026-10-22,https://example.com/p/7/20,Smart Home Hub #FestivePush #ad,27574,4317,156
+7,Instagram,2026-09-17,https://example.com/p/7/21,Smart Home Hub #FestivePush #ad,17189,2055,123
+7,Instagram,2026-04-05,https://example.com/p/7/22,Gadget Pro X #SpringRefresh #ad,21293,2496,139
+7,Instagram,2026-04-01,https://example.com/p/7/23,Gadget Pro X #SpringRefresh #ad,29949,4132,392
+7,Instagram,2026-06-07,https://example.com/p/7/24,Gadget Pro X #SummerSale #ad,22527,3282,105
+7,Instagram,2026-05-29,https://example.com/p/7/25,Gadget Pro X #SummerSale #ad,24046,3213,377
+7,Instagram,2026-06-03,https://example.com/p/7/26,Gadget Pro X #SummerSale #ad,23961,2161,239
+7,Instagram,2026-06-05,https://example.com/p/7/27,Gadget Pro X #SummerSale #ad,20653,2109,118
+8,Twitter,2026-03-04,https://example.com/p/8/28,Travel Pack #SpringRefresh #ad,110545,5989,239
+8,Twitter,2026-04-27,https://example.com/p/8/29,Travel Pack #SpringRefresh #ad,128714,8115,704
+8,Twitter,2026-03-10,https://example.com/p/8/30,Travel Pack #SpringRefresh #ad,75184,4189,313
+8,Twitter,2026-05-16,https://example.com/p/8/31,Urban Explorer Kit #SummerSale #ad,74383,4119,384
+8,Twitter,2026-09-21,https://example.com/p/8/32,Travel Pack #FestivePush #ad,53630,2013,241
+8,Twitter,2026-09-25,https://example.com/p/8/33,Travel Pack #FestivePush #ad,98095,5705,547
+8,Twitter,2026-10-17,https://example.com/p/8/34,Travel Pack #FestivePush #ad,98525,6714,585
+9,Twitter,2026-11-04,https://example.com/p/9/35,Yoga Mat #FestivePush #ad,13755,998,41
+9,Twitter,2026-11-07,https://example.com/p/9/36,Yoga Mat #FestivePush #ad,13640,872,54
+9,Twitter,2026-10-06,https://example.com/p/9/37,Yoga Mat #FestivePush #ad,19438,1605,170
+9,Twitter,2026-06-26,https://example.com/p/9/38,Yoga Mat #SummerSale #ad,9534,769,67
+9,Twitter,2026-06-26,https://example.com/p/9/39,Yoga Mat #SummerSale #ad,15649,1143,111
+10,Instagram,2026-09-24,https://example.com/p/10/40,Travel Pack #FestivePush #ad,9711,1038,58
+10,Instagram,2026-10-06,https://example.com/p/10/41,Travel Pack #FestivePush #ad,14902,1284,58
+10,Instagram,2026-07-12,https://example.com/p/10/42,Urban Explorer Kit #SummerSale #ad,14162,1107,104
+10,Instagram,2026-06-12,https://example.com/p/10/43,Urban Explorer Kit #SummerSale #ad,17575,1812,200
+10,Instagram,2026-06-25,https://example.com/p/10/44,Urban Explorer Kit #SummerSale #ad,10964,1037,105
+10,Instagram,2026-04-08,https://example.com/p/10/45,Travel Pack #SpringRefresh #ad,17088,1622,137
+10,Instagram,2026-03-06,https://example.com/p/10/46,Travel Pack #SpringRefresh #ad,14205,1419,96
+10,Instagram,2026-03-12,https://example.com/p/10/47,Travel Pack #SpringRefresh #ad,7529,773,66
+11,Twitter,2026-10-26,https://example.com/p/11/48,Travel Pack #FestivePush #ad,30360,2756,314
+12,Twitter,2026-03-30,https://example.com/p/12/49,Travel Pack #SpringRefresh #ad,22178,756,37
+12,Twitter,2026-03-08,https://example.com/p/12/50,Travel Pack #SpringRefresh #ad,37219,1431,95
+12,Twitter,2026-04-01,https://example.com/p/12/51,Travel Pack #SpringRefresh #ad,41428,1501,60
+12,Twitter,2026-04-20,https://example.com/p/12/52,Travel Pack #SpringRefresh #ad,26774,1127,55
+12,Twitter,2026-11-11,https://example.com/p/12/53,Travel Pack #FestivePush #ad,32909,1817,84
+12,Twitter,2026-10-23,https://example.com/p/12/54,Travel Pack #FestivePush #ad,24013,1007,51
+12,Twitter,2026-09-23,https://example.com/p/12/55,Travel Pack #FestivePush #ad,30908,1394,138
+12,Twitter,2026-09-18,https://example.com/p/12/56,Travel Pack #FestivePush #ad,23206,1211,90
+13,YouTube,2026-04-13,https://example.com/p/13/57,Makeup Essentials #SpringRefresh #ad,21123,1227,47
+13,YouTube,2026-11-13,https://example.com/p/13/58,Skincare Set #FestivePush #ad,11409,736,66
+14,Instagram,2026-06-30,https://example.com/p/14/59,Makeup Essentials #SummerSale #ad,6333,560,62
+14,Instagram,2026-07-10,https://example.com/p/14/60,Makeup Essentials #SummerSale #ad,9801,1332,111
+14,Instagram,2026-04-10,https://example.com/p/14/61,Skincare Set #SpringRefresh #ad,12811,1513,119
+14,Instagram,2026-03-30,https://example.com/p/14/62,Skincare Set #SpringRefresh #ad,9345,1244,72
+14,Instagram,2026-04-21,https://example.com/p/14/63,Skincare Set #SpringRefresh #ad,12774,1610,121
+14,Instagram,2026-04-22,https://example.com/p/14/64,Skincare Set #SpringRefresh #ad,5225,471,51
+14,Instagram,2026-09-28,https://example.com/p/14/65,Skincare Set #FestivePush #ad,5841,506,57
+14,Instagram,2026-11-08,https://example.com/p/14/66,Skincare Set #FestivePush #ad,11019,1132,111
+15,Twitter,2026-06-30,https://example.com/p/15/67,Yoga Mat #SummerSale #ad,26254,1932,58
+15,Twitter,2026-06-04,https://example.com/p/15/68,Yoga Mat #SummerSale #ad,19724,1310,94
+15,Twitter,2026-07-04,https://example.com/p/15/69,Yoga Mat #SummerSale #ad,18971,1034,113
+15,Twitter,2026-11-04,https://example.com/p/15/70,Yoga Mat #FestivePush #ad,14074,727,44
+15,Twitter,2026-10-25,https://example.com/p/15/71,Yoga Mat #FestivePush #ad,23550,1454,154
+15,Twitter,2026-10-26,https://example.com/p/15/72,Yoga Mat #FestivePush #ad,13953,726,74
+16,Instagram,2026-05-25,https://example.com/p/16/73,Gadget Pro X #SummerSale #ad,21940,1598,183
+16,Instagram,2026-07-09,https://example.com/p/16/74,Gadget Pro X #SummerSale #ad,49996,2508,120
+16,Instagram,2026-06-14,https://example.com/p/16/75,Gadget Pro X #SummerSale #ad,58755,3606,196
+16,Instagram,2026-04-01,https://example.com/p/16/76,Smart Home Hub #SpringRefresh #ad,59882,2698,142
+16,Instagram,2026-03-07,https://example.com/p/16/77,Smart Home Hub #SpringRefresh #ad,68418,4143,267
+16,Instagram,2026-10-22,https://example.com/p/16/78,Smart Home Hub #FestivePush #ad,39100,2191,189
+17,YouTube,2026-10-25,https://example.com/p/17/79,Urban Explorer Kit #FestivePush #ad,2599,137,9
+17,YouTube,2026-10-15,https://example.com/p/17/80,Urban Explorer Kit #FestivePush #ad,6240,323,38
+17,YouTube,2026-11-05,https://example.com/p/17/81,Urban Explorer Kit #FestivePush #ad,6676,358,40
+17,YouTube,2026-03-28,https://example.com/p/17/82,Travel Pack #SpringRefresh #ad,7883,451,23
+17,YouTube,2026-04-04,https://example.com/p/17/83,Travel Pack #SpringRefresh #ad,2553,149,12
+17,YouTube,2026-03-22,https://example.com/p/17/84,Travel Pack #SpringRefresh #ad,2734,238,18
+17,YouTube,2026-06-11,https://example.com/p/17/85,Urban Explorer Kit #SummerSale #ad,5142,325,22
+18,Instagram,2026-06-16,https://example.com/p/18/86,Smart Home Hub #SummerSale #ad,20788,1758,154
+19,YouTube,2026-05-30,https://example.com/p/19/87,Skincare Set #SummerSale #ad,1161,207,7
+19,YouTube,2026-06-13,https://example.com/p/19/88,Skincare Set #SummerSale #ad,1290,154,15
+19,YouTube,2026-10-01,https://example.com/p/19/89,Makeup Essentials #FestivePush #ad,2298,297,17
+19,YouTube,2026-11-08,https://example.com/p/19/90,Makeup Essentials #FestivePush #ad,3223,661,24
+19,YouTube,2026-09-22,https://example.com/p/19/91,Makeup Essentials #FestivePush #ad,1935,248,15
+19,YouTube,2026-04-02,https://example.com/p/19/92,Makeup Essentials #SpringRefresh #ad,3057,444,50
+19,YouTube,2026-03-07,https://example.com/p/19/93,Makeup Essentials #SpringRefresh #ad,1992,333,35
+19,YouTube,2026-03-23,https://example.com/p/19/94,Makeup Essentials #SpringRefresh #ad,2941,512,24
+20,Instagram,2026-05-22,https://example.com/p/20/95,Makeup Essentials #SummerSale #ad,5736,693,79
+20,Instagram,2026-06-08,https://example.com/p/20/96,Makeup Essentials #SummerSale #ad,5998,665,26
+20,Instagram,2026-05-23,https://example.com/p/20/97,Makeup Essentials #SummerSale #ad,5513,469,20
+20,Instagram,2026-06-09,https://example.com/p/20/98,Makeup Essentials #SummerSale #ad,6248,681,75
+20,Instagram,2026-10-21,https://example.com/p/20/99,Skincare Set #FestivePush #ad,4008,410,22
+20,Instagram,2026-10-05,https://example.com/p/20/100,Skincare Set #FestivePush #ad,3733,302,27
+20,Instagram,2026-10-17,https://example.com/p/20/101,Skincare Set #FestivePush #ad,7668,673,61
+20,Instagram,2026-04-04,https://example.com/p/20/102,Skincare Set #SpringRefresh #ad,7660,938,61
+20,Instagram,2026-04-15,https://example.com/p/20/103,Skincare Set #SpringRefresh #ad,2570,316,23
+20,Instagram,2026-03-17,https://example.com/p/20/104,Skincare Set #SpringRefresh #ad,3685,327,31
+20,Instagram,2026-04-06,https://example.com/p/20/105,Skincare Set #SpringRefresh #ad,3650,344,31
+21,YouTube,2026-11-06,https://example.com/p/21/106,Smart Home Hub #FestivePush #ad,2183,241,26
+21,YouTube,2026-04-29,https://example.com/p/21/107,Smart Home Hub #SpringRefresh #ad,1465,153,16
+21,YouTube,2026-04-03,https://example.com/p/21/108,Smart Home Hub #SpringRefresh #ad,1427,195,5
+21,YouTube,2026-06-10,https://example.com/p/21/109,Gadget Pro X #SummerSale #ad,2444,353,15
+21,YouTube,2026-05-15,https://example.com/p/21/110,Gadget Pro X #SummerSale #ad,2547,217,22
+22,YouTube,2026-07-10,https://example.com/p/22/111,Gourmet Box #SummerSale #ad,26551,645,47
+22,YouTube,2026-05-20,https://example.com/p/22/112,Gourmet Box #SummerSale #ad,15728,660,40
+22,YouTube,2026-10-28,https://example.com/p/22/113,Gourmet Box #FestivePush #ad,7969,216,25
+22,YouTube,2026-11-04,https://example.com/p/22/114,Gourmet Box #FestivePush #ad,10846,370,26
+22,YouTube,2026-09-15,https://example.com/p/22/115,Gourmet Box #FestivePush #ad,27329,984,79
+23,YouTube,2026-09-30,https://example.com/p/23/116,Makeup Essentials #FestivePush #ad,4326,385,43
+23,YouTube,2026-10-25,https://example.com/p/23/117,Makeup Essentials #FestivePush #ad,8437,758,27
+23,YouTube,2026-10-12,https://example.com/p/23/118,Makeup Essentials #FestivePush #ad,4529,442,51
+24,Instagram,2026-07-05,https://example.com/p/24/119,Gourmet Box #SummerSale #ad,36355,2208,222
+24,Instagram,2026-06-02,https://example.com/p/24/120,Gourmet Box #SummerSale #ad,31026,1670,88
+25,Facebook,2026-03-11,https://example.com/p/25/121,Gadget Pro X #SpringRefresh #ad,21424,1712,84
+25,Facebook,2026-03-09,https://example.com/p/25/122,Gadget Pro X #SpringRefresh #ad,11848,894,37
+25,Facebook,2026-06-28,https://example.com/p/25/123,Smart Home Hub #SummerSale #ad,16343,720,50
+25,Facebook,2026-05-30,https://example.com/p/25/124,Smart Home Hub #SummerSale #ad,33999,2397,146
+25,Facebook,2026-10-06,https://example.com/p/25/125,Smart Home Hub #FestivePush #ad,39751,1865,84
+25,Facebook,2026-09-22,https://example.com/p/25/126,Smart Home Hub #FestivePush #ad,19745,1574,47
+26,Instagram,2026-06-13,https://example.com/p/26/127,Gadget Pro X #SummerSale #ad,22038,2025,63
+26,Instagram,2026-05-15,https://example.com/p/26/128,Gadget Pro X #SummerSale #ad,23929,1711,75
+26,Instagram,2026-07-01,https://example.com/p/26/129,Gadget Pro X #SummerSale #ad,18063,1511,129
+27,Instagram,2026-11-04,https://example.com/p/27/130,Healthy Snacks #FestivePush #ad,2044,250,9
+27,Instagram,2026-06-08,https://example.com/p/27/131,Gourmet Box #SummerSale #ad,1059,140,7
+27,Instagram,2026-07-11,https://example.com/p/27/132,Gourmet Box #SummerSale #ad,2096,219,23
+27,Instagram,2026-06-04,https://example.com/p/27/133,Gourmet Box #SummerSale #ad,1219,148,16
+27,Instagram,2026-05-17,https://example.com/p/27/134,Gourmet Box #SummerSale #ad,1161,90,7
+27,Instagram,2026-03-10,https://example.com/p/27/135,Gourmet Box #SpringRefresh #ad,1123,93,4
+27,Instagram,2026-04-11,https://example.com/p/27/136,Gourmet Box #SpringRefresh #ad,1891,230,20
+27,Instagram,2026-04-20,https://example.com/p/27/137,Gourmet Box #SpringRefresh #ad,1146,86,5
+27,Instagram,2026-03-27,https://example.com/p/27/138,Gourmet Box #SpringRefresh #ad,1051,121,4
+28,Instagram,2026-04-19,https://example.com/p/28/139,Travel Pack #SpringRefresh #ad,15481,526,51
+28,Instagram,2026-04-05,https://example.com/p/28/140,Travel Pack #SpringRefresh #ad,6919,198,23
+28,Instagram,2026-03-27,https://example.com/p/28/141,Travel Pack #SpringRefresh #ad,5873,272,21
+28,Instagram,2026-04-20,https://example.com/p/28/142,Travel Pack #SpringRefresh #ad,19265,769,80
+28,Instagram,2026-10-04,https://example.com/p/28/143,Travel Pack #FestivePush #ad,17040,812,29
+28,Instagram,2026-11-07,https://example.com/p/28/144,Travel Pack #FestivePush #ad,8644,435,48
+28,Instagram,2026-11-03,https://example.com/p/28/145,Travel Pack #FestivePush #ad,19817,621,65
+28,Instagram,2026-06-17,https://example.com/p/28/146,Urban Explorer Kit #SummerSale #ad,11100,313,17
+28,Instagram,2026-06-19,https://example.com/p/28/147,Urban Explorer Kit #SummerSale #ad,7042,221,18
+28,Instagram,2026-06-30,https://example.com/p/28/148,Urban Explorer Kit #SummerSale #ad,6980,356,38
+29,Instagram,2026-07-11,https://example.com/p/29/149,Yoga Mat #SummerSale #ad,27592,1381,60
+29,Instagram,2026-06-24,https://example.com/p/29/150,Yoga Mat #SummerSale #ad,30654,1764,206
+29,Instagram,2026-07-09,https://example.com/p/29/151,Yoga Mat #SummerSale #ad,27216,1318,43
+29,Instagram,2026-06-01,https://example.com/p/29/152,Yoga Mat #SummerSale #ad,33256,2541,114
+30,YouTube,2026-04-15,https://example.com/p/30/153,Healthy Snacks #SpringRefresh #ad,39698,1364,60
+30,YouTube,2026-04-21,https://example.com/p/30/154,Healthy Snacks #SpringRefresh #ad,26510,1472,94
+31,Twitter,2026-03-01,https://example.com/p/31/155,Smart Home Hub #SpringRefresh #ad,2868,265,19
+31,Twitter,2026-03-12,https://example.com/p/31/156,Smart Home Hub #SpringRefresh #ad,6078,482,51
+31,Twitter,2026-07-10,https://example.com/p/31/157,Gadget Pro X #SummerSale #ad,5859,579,44
+32,Twitter,2026-07-02,https://example.com/p/32/158,Makeup Essentials #SummerSale #ad,5901,293,27
+32,Twitter,2026-06-29,https://example.com/p/32/159,Makeup Essentials #SummerSale #ad,13676,629,68
+32,Twitter,2026-05-27,https://example.com/p/32/160,Makeup Essentials #SummerSale #ad,17490,1079,69
+32,Twitter,2026-04-05,https://example.com/p/32/161,Skincare Set #SpringRefresh #ad,6378,292,34
+32,Twitter,2026-04-02,https://example.com/p/32/162,Skincare Set #SpringRefresh #ad,13454,813,78
+32,Twitter,2026-03-08,https://example.com/p/32/163,Skincare Set #SpringRefresh #ad,15967,1133,44
+32,Twitter,2026-09-20,https://example.com/p/32/164,Skincare Set #FestivePush #ad,8477,370,25
+32,Twitter,2026-09-16,https://example.com/p/32/165,Skincare Set #FestivePush #ad,18839,1154,47
+32,Twitter,2026-10-06,https://example.com/p/32/166,Skincare Set #FestivePush #ad,19038,1148,74
+32,Twitter,2026-11-14,https://example.com/p/32/167,Skincare Set #FestivePush #ad,5475,365,42
+33,Instagram,2026-06-05,https://example.com/p/33/168,Urban Explorer Kit #SummerSale #ad,10283,560,34
+33,Instagram,2026-05-16,https://example.com/p/33/169,Urban Explorer Kit #SummerSale #ad,4974,304,13
+33,Instagram,2026-07-11,https://example.com/p/33/170,Urban Explorer Kit #SummerSale #ad,5311,357,34
+34,Instagram,2026-06-18,https://example.com/p/34/171,Healthy Snacks #SummerSale #ad,9942,442,39
+34,Instagram,2026-06-24,https://example.com/p/34/172,Healthy Snacks #SummerSale #ad,6535,182,16
+34,Instagram,2026-09-24,https://example.com/p/34/173,Gourmet Box #FestivePush #ad,7041,199,22
+34,Instagram,2026-11-11,https://example.com/p/34/174,Gourmet Box #FestivePush #ad,13229,355,32
+34,Instagram,2026-09-29,https://example.com/p/34/175,Gourmet Box #FestivePush #ad,7609,342,25
+34,Instagram,2026-10-16,https://example.com/p/34/176,Gourmet Box #FestivePush #ad,4281,171,10
+35,Instagram,2026-04-07,https://example.com/p/35/177,Gourmet Box #SpringRefresh #ad,76874,5374,206
+35,Instagram,2026-05-29,https://example.com/p/35/178,Gourmet Box #SummerSale #ad,112169,6296,535
+35,Instagram,2026-05-31,https://example.com/p/35/179,Gourmet Box #SummerSale #ad,55270,3121,292
+35,Instagram,2026-06-29,https://example.com/p/35/180,Gourmet Box #SummerSale #ad,39326,2985,248
+35,Instagram,2026-09-25,https://example.com/p/35/181,Healthy Snacks #FestivePush #ad,106488,6061,369
+35,Instagram,2026-09-23,https://example.com/p/35/182,Healthy Snacks #FestivePush #ad,80577,5954,706
+36,Twitter,2026-10-23,https://example.com/p/36/183,Travel Pack #FestivePush #ad,12881,1288,79
+36,Twitter,2026-10-28,https://example.com/p/36/184,Travel Pack #FestivePush #ad,9084,761,37
+36,Twitter,2026-10-18,https://example.com/p/36/185,Travel Pack #FestivePush #ad,4614,345,24
+36,Twitter,2026-11-14,https://example.com/p/36/186,Travel Pack #FestivePush #ad,7988,640,21
+37,YouTube,2026-10-18,https://example.com/p/37/187,Pro-Fit Tracker #FestivePush #ad,32650,2649,299
+38,Facebook,2026-03-28,https://example.com/p/38/188,Makeup Essentials #SpringRefresh #ad,73743,6559,591
+38,Facebook,2026-04-20,https://example.com/p/38/189,Makeup Essentials #SpringRefresh #ad,75083,7755,277
+38,Facebook,2026-03-19,https://example.com/p/38/190,Makeup Essentials #SpringRefresh #ad,38139,3094,325
+38,Facebook,2026-03-30,https://example.com/p/38/191,Makeup Essentials #SpringRefresh #ad,91011,9000,880
+38,Facebook,2026-11-04,https://example.com/p/38/192,Skincare Set #FestivePush #ad,79184,6539,516
+38,Facebook,2026-10-26,https://example.com/p/38/193,Skincare Set #FestivePush #ad,86412,9058,980
+38,Facebook,2026-10-08,https://example.com/p/38/194,Skincare Set #FestivePush #ad,41520,2710,166
+39,Twitter,2026-04-05,https://example.com/p/39/195,Yoga Mat #SpringRefresh #ad,15173,1273,49
+39,Twitter,2026-03-17,https://example.com/p/39/196,Yoga Mat #SpringRefresh #ad,12150,586,63
+39,Twitter,2026-05-22,https://example.com/p/39/197,Yoga Mat #SummerSale #ad,15255,995,100
+39,Twitter,2026-06-07,https://example.com/p/39/198,Yoga Mat #SummerSale #ad,5920,343,37
+39,Twitter,2026-10-19,https://example.com/p/39/199,Yoga Mat #FestivePush #ad,16701,1010,35
+40,YouTube,2026-10-18,https://example.com/p/40/200,Yoga Mat #FestivePush #ad,15575,626,40
+40,YouTube,2026-10-26,https://example.com/p/40/201,Yoga Mat #FestivePush #ad,15797,481,40
+40,YouTube,2026-11-02,https://example.com/p/40/202,Yoga Mat #FestivePush #ad,20280,782,69
+40,YouTube,2026-03-14,https://example.com/p/40/203,Yoga Mat #SpringRefresh #ad,18171,721,47
+41,Twitter,2026-05-17,https://example.com/p/41/204,Gadget Pro X #SummerSale #ad,18409,788,68
+41,Twitter,2026-09-23,https://example.com/p/41/205,Gadget Pro X #FestivePush #ad,13396,519,56
+41,Twitter,2026-09-19,https://example.com/p/41/206,Gadget Pro X #FestivePush #ad,27069,985,32
+42,Twitter,2026-07-10,https://example.com/p/42/207,Gourmet Box #SummerSale #ad,16329,577,60
+42,Twitter,2026-05-22,https://example.com/p/42/208,Gourmet Box #SummerSale #ad,22873,985,111
+42,Twitter,2026-06-20,https://example.com/p/42/209,Gourmet Box #SummerSale #ad,29982,1315,82
+43,Instagram,2026-06-30,https://example.com/p/43/210,Gadget Pro X #SummerSale #ad,2935,176,16
+43,Instagram,2026-09-21,https://example.com/p/43/211,Smart Home Hub #FestivePush #ad,2723,141,13
+43,Instagram,2026-10-30,https://example.com/p/43/212,Smart Home Hub #FestivePush #ad,8474,654,45
+43,Instagram,2026-04-04,https://example.com/p/43/213,Smart Home Hub #SpringRefresh #ad,7092,423,32
+43,Instagram,2026-03-03,https://example.com/p/43/214,Smart Home Hub #SpringRefresh #ad,4333,387,38
+43,Instagram,2026-03-22,https://example.com/p/43/215,Smart Home Hub #SpringRefresh #ad,5861,326,13
+43,Instagram,2026-04-24,https://example.com/p/43/216,Smart Home Hub #SpringRefresh #ad,3572,228,25
+44,Instagram,2026-10-30,https://example.com/p/44/217,Healthy Snacks #FestivePush #ad,15467,1151,92
+44,Instagram,2026-11-12,https://example.com/p/44/218,Healthy Snacks #FestivePush #ad,36152,2385,153
+44,Instagram,2026-11-11,https://example.com/p/44/219,Healthy Snacks #FestivePush #ad,32276,1470,84
+45,YouTube,2026-06-08,https://example.com/p/45/220,Gourmet Box #SummerSale #ad,107410,2302,72
+45,YouTube,2026-09-29,https://example.com/p/45/221,Gourmet Box #FestivePush #ad,72736,1617,187
+45,YouTube,2026-10-20,https://example.com/p/45/222,Gourmet Box #FestivePush #ad,115235,2328,159
+45,YouTube,2026-10-08,https://example.com/p/45/223,Gourmet Box #FestivePush #ad,131704,3215,135
+45,YouTube,2026-04-06,https://example.com/p/45/224,Gourmet Box #SpringRefresh #ad,153464,3543,204
+45,YouTube,2026-03-07,https://example.com/p/45/225,Gourmet Box #SpringRefresh #ad,95542,2672,214
+45,YouTube,2026-03-08,https://example.com/p/45/226,Gourmet Box #SpringRefresh #ad,116652,3262,237
+46,YouTube,2026-11-06,https://example.com/p/46/227,Makeup Essentials #FestivePush #ad,1790,133,7
+46,YouTube,2026-04-14,https://example.com/p/46/228,Skincare Set #SpringRefresh #ad,6119,690,71
+46,YouTube,2026-04-09,https://example.com/p/46/229,Skincare Set #SpringRefresh #ad,4525,494,24
+46,YouTube,2026-03-25,https://example.com/p/46/230,Skincare Set #SpringRefresh #ad,4821,552,33
+46,YouTube,2026-04-28,https://example.com/p/46/231,Skincare Set #SpringRefresh #ad,4165,431,36
+47,Instagram,2026-09-20,https://example.com/p/47/232,Pro-Fit Tracker #FestivePush #ad,40332,934,87
+47,Instagram,2026-10-29,https://example.com/p/47/233,Pro-Fit Tracker #FestivePush #ad,61471,1611,156
+47,Instagram,2026-09-29,https://example.com/p/47/234,Pro-Fit Tracker #FestivePush #ad,85745,2631,307
+47,Instagram,2026-03-23,https://example.com/p/47/235,Yoga Mat #SpringRefresh #ad,38793,931,109
+47,Instagram,2026-04-08,https://example.com/p/47/236,Yoga Mat #SpringRefresh #ad,75852,1602,117
+47,Instagram,2026-04-04,https://example.com/p/47/237,Yoga Mat #SpringRefresh #ad,78038,2595,166
+47,Instagram,2026-03-15,https://example.com/p/47/238,Yoga Mat #SpringRefresh #ad,58438,2079,65
+48,YouTube,2026-07-13,https://example.com/p/48/239,Healthy Snacks #SummerSale #ad,34353,1916,85
+48,YouTube,2026-06-05,https://example.com/p/48/240,Healthy Snacks #SummerSale #ad,24783,1240,91
+49,YouTube,2026-09-19,https://example.com/p/49/241,Skincare Set #FestivePush #ad,15926,953,102
+49,YouTube,2026-04-25,https://example.com/p/49/242,Makeup Essentials #SpringRefresh #ad,12498,802,29
+49,YouTube,2026-03-01,https://example.com/p/49/243,Makeup Essentials #SpringRefresh #ad,8638,670,48
+49,YouTube,2026-04-25,https://example.com/p/49/244,Makeup Essentials #SpringRefresh #ad,7352,454,51
+49,YouTube,2026-05-21,https://example.com/p/49/245,Skincare Set #SummerSale #ad,9314,487,33
+49,YouTube,2026-06-11,https://example.com/p/49/246,Skincare Set #SummerSale #ad,5530,308,9
+50,Instagram,2026-06-04,https://example.com/p/50/247,Healthy Snacks #SummerSale #ad,83905,2711,197
+50,Instagram,2026-05-22,https://example.com/p/50/248,Healthy Snacks #SummerSale #ad,168501,4636,163
+50,Instagram,2026-06-06,https://example.com/p/50/249,Healthy Snacks #SummerSale #ad,132187,5120,193
+50,Instagram,2026-06-29,https://example.com/p/50/250,Healthy Snacks #SummerSale #ad,244507,9169,448
+50,Instagram,2026-03-21,https://example.com/p/50/251,Gourmet Box #SpringRefresh #ad,152278,3225,308
+50,Instagram,2026-03-31,https://example.com/p/50/252,Gourmet Box #SpringRefresh #ad,131515,4371,290
+51,Instagram,2026-07-07,https://example.com/p/51/253,Travel Pack #SummerSale #ad,68529,3417,332
+51,Instagram,2026-05-21,https://example.com/p/51/254,Travel Pack #SummerSale #ad,78722,4291,484
+51,Instagram,2026-06-14,https://example.com/p/51/255,Travel Pack #SummerSale #ad,22940,1072,57
+51,Instagram,2026-04-22,https://example.com/p/51/256,Travel Pack #SpringRefresh #ad,33102,1904,89
+51,Instagram,2026-03-06,https://example.com/p/51/257,Travel Pack #SpringRefresh #ad,39066,1930,231
+51,Instagram,2026-09-24,https://example.com/p/51/258,Travel Pack #FestivePush #ad,61261,3354,385
+51,Instagram,2026-09-21,https://example.com/p/51/259,Travel Pack #FestivePush #ad,50058,1766,199
+52,Instagram,2026-06-11,https://example.com/p/52/260,Travel Pack #SummerSale #ad,7470,411,37
+52,Instagram,2026-03-25,https://example.com/p/52/261,Urban Explorer Kit #SpringRefresh #ad,5325,260,21
+52,Instagram,2026-04-12,https://example.com/p/52/262,Urban Explorer Kit #SpringRefresh #ad,6514,461,37
+52,Instagram,2026-04-12,https://example.com/p/52/263,Urban Explorer Kit #SpringRefresh #ad,8477,732,87
+52,Instagram,2026-03-10,https://example.com/p/52/264,Urban Explorer Kit #SpringRefresh #ad,6132,486,37
+52,Instagram,2026-11-06,https://example.com/p/52/265,Urban Explorer Kit #FestivePush #ad,7139,429,18
+52,Instagram,2026-11-04,https://example.com/p/52/266,Urban Explorer Kit #FestivePush #ad,7162,546,17
+52,Instagram,2026-10-27,https://example.com/p/52/267,Urban Explorer Kit #FestivePush #ad,4067,205,6
+53,Instagram,2026-09-27,https://example.com/p/53/268,Healthy Snacks #FestivePush #ad,11708,681,31
+54,Facebook,2026-06-05,https://example.com/p/54/269,Urban Explorer Kit #SummerSale #ad,21515,566,59
+54,Facebook,2026-11-01,https://example.com/p/54/270,Travel Pack #FestivePush #ad,26691,840,65
+55,Instagram,2026-06-18,https://example.com/p/55/271,Smart Home Hub #SummerSale #ad,17615,834,54
+55,Instagram,2026-06-09,https://example.com/p/55/272,Smart Home Hub #SummerSale #ad,14133,847,51
+55,Instagram,2026-05-29,https://example.com/p/55/273,Smart Home Hub #SummerSale #ad,29121,1833,62
+56,Instagram,2026-10-21,https://example.com/p/56/274,Gadget Pro X #FestivePush #ad,74298,7695,353
+56,Instagram,2026-05-20,https://example.com/p/56/275,Smart Home Hub #SummerSale #ad,60345,4098,201
+56,Instagram,2026-03-31,https://example.com/p/56/276,Gadget Pro X #SpringRefresh #ad,44443,2802,118
+56,Instagram,2026-03-06,https://example.com/p/56/277,Gadget Pro X #SpringRefresh #ad,58845,3714,372
+56,Instagram,2026-04-08,https://example.com/p/56/278,Gadget Pro X #SpringRefresh #ad,56795,5995,587
+57,Instagram,2026-06-30,https://example.com/p/57/279,Skincare Set #SummerSale #ad,10343,872,100
+57,Instagram,2026-06-08,https://example.com/p/57/280,Skincare Set #SummerSale #ad,32509,4212,461
+57,Instagram,2026-04-09,https://example.com/p/57/281,Skincare Set #SpringRefresh #ad,32921,4264,291
+58,YouTube,2026-05-21,https://example.com/p/58/282,Healthy Snacks #SummerSale #ad,61897,5421,335
+59,Instagram,2026-09-17,https://example.com/p/59/283,Gadget Pro X #FestivePush #ad,107656,3691,441
+59,Instagram,2026-09-20,https://example.com/p/59/284,Gadget Pro X #FestivePush #ad,145756,7413,884
+59,Instagram,2026-10-29,https://example.com/p/59/285,Gadget Pro X #FestivePush #ad,166473,7940,375
+59,Instagram,2026-09-16,https://example.com/p/59/286,Gadget Pro X #FestivePush #ad,163248,9755,635
+59,Instagram,2026-04-03,https://example.com/p/59/287,Smart Home Hub #SpringRefresh #ad,152528,5973,269
+59,Instagram,2026-03-14,https://example.com/p/59/288,Smart Home Hub #SpringRefresh #ad,115996,6972,740
+59,Instagram,2026-03-08,https://example.com/p/59/289,Smart Home Hub #SpringRefresh #ad,152584,7022,461
+59,Instagram,2026-06-02,https://example.com/p/59/290,Smart Home Hub #SummerSale #ad,70566,3106,283
+59,Instagram,2026-05-25,https://example.com/p/59/291,Smart Home Hub #SummerSale #ad,130281,6016,572
+59,Instagram,2026-05-27,https://example.com/p/59/292,Smart Home Hub #SummerSale #ad,125567,4501,196
+59,Instagram,2026-05-21,https://example.com/p/59/293,Smart Home Hub #SummerSale #ad,45996,2420,289
+60,YouTube,2026-06-20,https://example.com/p/60/294,Travel Pack #SummerSale #ad,9959,669,62
+60,YouTube,2026-09-29,https://example.com/p/60/295,Urban Explorer Kit #FestivePush #ad,6199,413,35
+60,YouTube,2026-10-02,https://example.com/p/60/296,Urban Explorer Kit #FestivePush #ad,4744,320,12
+60,YouTube,2026-03-29,https://example.com/p/60/297,Travel Pack #SpringRefresh #ad,5587,384,18
+60,YouTube,2026-04-13,https://example.com/p/60/298,Travel Pack #SpringRefresh #ad,14721,1074,110
+60,YouTube,2026-04-27,https://example.com/p/60/299,Travel Pack #SpringRefresh #ad,10165,443,16
+60,YouTube,2026-04-03,https://example.com/p/60/300,Travel Pack #SpringRefresh #ad,12276,875,104
+61,Instagram,2026-06-23,https://example.com/p/61/301,Yoga Mat #SummerSale #ad,19881,2046,73
+61,Instagram,2026-07-06,https://example.com/p/61/302,Yoga Mat #SummerSale #ad,13935,1401,88
+61,Instagram,2026-07-06,https://example.com/p/61/303,Yoga Mat #SummerSale #ad,20529,2167,131
+61,Instagram,2026-03-02,https://example.com/p/61/304,Yoga Mat #SpringRefresh #ad,41938,3135,318
+61,Instagram,2026-03-13,https://example.com/p/61/305,Yoga Mat #SpringRefresh #ad,12023,777,33
+61,Instagram,2026-10-16,https://example.com/p/61/306,Yoga Mat #FestivePush #ad,22776,1518,47
+61,Instagram,2026-10-07,https://example.com/p/61/307,Yoga Mat #FestivePush #ad,19913,1470,77
+61,Instagram,2026-11-03,https://example.com/p/61/308,Yoga Mat #FestivePush #ad,15591,1051,45
+62,Instagram,2026-10-15,https://example.com/p/62/309,Urban Explorer Kit #FestivePush #ad,19067,1122,110
+62,Instagram,2026-11-14,https://example.com/p/62/310,Urban Explorer Kit #FestivePush #ad,15971,1004,43
+62,Instagram,2026-04-20,https://example.com/p/62/311,Urban Explorer Kit #SpringRefresh #ad,11948,957,61
+62,Instagram,2026-03-13,https://example.com/p/62/312,Urban Explorer Kit #SpringRefresh #ad,8629,393,44
+62,Instagram,2026-03-12,https://example.com/p/62/313,Urban Explorer Kit #SpringRefresh #ad,9352,744,27
+62,Instagram,2026-03-20,https://example.com/p/62/314,Urban Explorer Kit #SpringRefresh #ad,15463,1249,114
+63,Twitter,2026-09-28,https://example.com/p/63/315,Skincare Set #FestivePush #ad,25819,1666,112
+64,Instagram,2026-07-08,https://example.com/p/64/316,Makeup Essentials #SummerSale #ad,4492,275,32
+64,Instagram,2026-06-16,https://example.com/p/64/317,Makeup Essentials #SummerSale #ad,3849,351,18
+64,Instagram,2026-05-26,https://example.com/p/64/318,Makeup Essentials #SummerSale #ad,3409,232,10
+65,YouTube,2026-10-08,https://example.com/p/65/319,Gadget Pro X #FestivePush #ad,10382,596,31
+65,YouTube,2026-06-04,https://example.com/p/65/320,Smart Home Hub #SummerSale #ad,17277,877,96
+65,YouTube,2026-05-23,https://example.com/p/65/321,Smart Home Hub #SummerSale #ad,17840,1163,57
+65,YouTube,2026-04-27,https://example.com/p/65/322,Gadget Pro X #SpringRefresh #ad,14653,856,26
+65,YouTube,2026-03-15,https://example.com/p/65/323,Gadget Pro X #SpringRefresh #ad,9678,520,59
+66,YouTube,2026-03-24,https://example.com/p/66/324,Makeup Essentials #SpringRefresh #ad,27605,1635,64
+67,YouTube,2026-06-10,https://example.com/p/67/325,Pro-Fit Tracker #SummerSale #ad,64668,3556,289
+68,Twitter,2026-05-19,https://example.com/p/68/326,Healthy Snacks #SummerSale #ad,78219,1752,158
+68,Twitter,2026-07-13,https://example.com/p/68/327,Healthy Snacks #SummerSale #ad,97753,2157,108
+68,Twitter,2026-06-29,https://example.com/p/68/328,Healthy Snacks #SummerSale #ad,42344,1138,107
+68,Twitter,2026-05-30,https://example.com/p/68/329,Healthy Snacks #SummerSale #ad,46950,1665,118
+68,Twitter,2026-09-26,https://example.com/p/68/330,Healthy Snacks #FestivePush #ad,73112,2310,154
+69,Instagram,2026-04-17,https://example.com/p/69/331,Gourmet Box #SpringRefresh #ad,4703,407,43
+70,Facebook,2026-04-08,https://example.com/p/70/332,Smart Home Hub #SpringRefresh #ad,4196,682,32
+70,Facebook,2026-03-06,https://example.com/p/70/333,Smart Home Hub #SpringRefresh #ad,5878,592,39
+70,Facebook,2026-03-18,https://example.com/p/70/334,Smart Home Hub #SpringRefresh #ad,14418,2156,114
+71,Facebook,2026-04-14,https://example.com/p/71/335,Skincare Set #SpringRefresh #ad,41038,2255,117
+71,Facebook,2026-03-04,https://example.com/p/71/336,Skincare Set #SpringRefresh #ad,61113,3572,160
+71,Facebook,2026-04-08,https://example.com/p/71/337,Skincare Set #SpringRefresh #ad,61783,2171,205
+71,Facebook,2026-03-09,https://example.com/p/71/338,Skincare Set #SpringRefresh #ad,60918,2908,170
+72,Twitter,2026-10-08,https://example.com/p/72/339,Yoga Mat #FestivePush #ad,2657,216,8
+72,Twitter,2026-10-19,https://example.com/p/72/340,Yoga Mat #FestivePush #ad,2759,222,24
+72,Twitter,2026-11-06,https://example.com/p/72/341,Yoga Mat #FestivePush #ad,3744,429,27
+72,Twitter,2026-10-24,https://example.com/p/72/342,Yoga Mat #FestivePush #ad,1390,120,4
+73,Instagram,2026-09-27,https://example.com/p/73/343,Gourmet Box #FestivePush #ad,19914,1599,68
+73,Instagram,2026-10-24,https://example.com/p/73/344,Gourmet Box #FestivePush #ad,16910,1385,126
+73,Instagram,2026-11-06,https://example.com/p/73/345,Gourmet Box #FestivePush #ad,9867,543,52
+73,Instagram,2026-11-12,https://example.com/p/73/346,Gourmet Box #FestivePush #ad,17866,1520,125
+73,Instagram,2026-07-14,https://example.com/p/73/347,Gourmet Box #SummerSale #ad,11619,848,38
+73,Instagram,2026-07-01,https://example.com/p/73/348,Gourmet Box #SummerSale #ad,13926,1064,31
+73,Instagram,2026-06-08,https://example.com/p/73/349,Gourmet Box #SummerSale #ad,13072,784,65
+73,Instagram,2026-06-29,https://example.com/p/73/350,Gourmet Box #SummerSale #ad,11006,873,85
+74,Twitter,2026-11-11,https://example.com/p/74/351,Travel Pack #FestivePush #ad,11123,806,49
+74,Twitter,2026-09-19,https://example.com/p/74/352,Travel Pack #FestivePush #ad,11421,878,79
+74,Twitter,2026-09-16,https://example.com/p/74/353,Travel Pack #FestivePush #ad,16988,1573,92
+74,Twitter,2026-11-02,https://example.com/p/74/354,Travel Pack #FestivePush #ad,18215,1236,39
+75,YouTube,2026-07-12,https://example.com/p/75/355,Travel Pack #SummerSale #ad,44246,1197,128
+75,YouTube,2026-07-14,https://example.com/p/75/356,Travel Pack #SummerSale #ad,120841,3073,111
+75,YouTube,2026-05-24,https://example.com/p/75/357,Travel Pack #SummerSale #ad,120140,2475,82
+75,YouTube,2026-06-07,https://example.com/p/75/358,Travel Pack #SummerSale #ad,58239,2040,186
+75,YouTube,2026-10-17,https://example.com/p/75/359,Urban Explorer Kit #FestivePush #ad,64539,1782,90
+75,YouTube,2026-03-16,https://example.com/p/75/360,Travel Pack #SpringRefresh #ad,91984,2504,259
+76,Twitter,2026-05-22,https://example.com/p/76/361,Gadget Pro X #SummerSale #ad,52050,2500,244
+76,Twitter,2026-07-08,https://example.com/p/76/362,Gadget Pro X #SummerSale #ad,55341,1871,178
+76,Twitter,2026-07-05,https://example.com/p/76/363,Gadget Pro X #SummerSale #ad,57545,2290,234
+76,Twitter,2026-10-08,https://example.com/p/76/364,Gadget Pro X #FestivePush #ad,51140,2294,74
+76,Twitter,2026-10-01,https://example.com/p/76/365,Gadget Pro X #FestivePush #ad,37864,1727,172
+76,Twitter,2026-11-11,https://example.com/p/76/366,Gadget Pro X #FestivePush #ad,25412,932,72
+77,Instagram,2026-06-21,https://example.com/p/77/367,Makeup Essentials #SummerSale #ad,12483,929,40
+77,Instagram,2026-05-25,https://example.com/p/77/368,Makeup Essentials #SummerSale #ad,19527,1775,120
+77,Instagram,2026-07-10,https://example.com/p/77/369,Makeup Essentials #SummerSale #ad,14110,1334,70
+77,Instagram,2026-05-18,https://example.com/p/77/370,Makeup Essentials #SummerSale #ad,10032,993,99
+77,Instagram,2026-10-07,https://example.com/p/77/371,Makeup Essentials #FestivePush #ad,23509,1457,134
+77,Instagram,2026-10-28,https://example.com/p/77/372,Makeup Essentials #FestivePush #ad,7276,575,37
+77,Instagram,2026-10-30,https://example.com/p/77/373,Makeup Essentials #FestivePush #ad,12109,732,30
+77,Instagram,2026-03-14,https://example.com/p/77/374,Makeup Essentials #SpringRefresh #ad,12304,1180,79
+77,Instagram,2026-04-28,https://example.com/p/77/375,Makeup Essentials #SpringRefresh #ad,14625,1101,131
+77,Instagram,2026-03-04,https://example.com/p/77/376,Makeup Essentials #SpringRefresh #ad,17105,1624,176
+78,Facebook,2026-06-10,https://example.com/p/78/377,Smart Home Hub #SummerSale #ad,6403,402,42
+78,Facebook,2026-05-24,https://example.com/p/78/378,Smart Home Hub #SummerSale #ad,9253,736,38
+78,Facebook,2026-10-20,https://example.com/p/78/379,Gadget Pro X #FestivePush #ad,18765,1304,69
+79,Facebook,2026-03-18,https://example.com/p/79/380,Travel Pack #SpringRefresh #ad,17961,1241,79
+79,Facebook,2026-04-24,https://example.com/p/79/381,Travel Pack #SpringRefresh #ad,17258,1044,59
+79,Facebook,2026-03-03,https://example.com/p/79/382,Travel Pack #SpringRefresh #ad,26204,1405,154
+79,Facebook,2026-06-21,https://example.com/p/79/383,Travel Pack #SummerSale #ad,11742,767,39
+79,Facebook,2026-06-05,https://example.com/p/79/384,Travel Pack #SummerSale #ad,22898,1826,117
+79,Facebook,2026-06-18,https://example.com/p/79/385,Travel Pack #SummerSale #ad,23182,1694,136
+79,Facebook,2026-06-26,https://example.com/p/79/386,Travel Pack #SummerSale #ad,14585,779,67
+79,Facebook,2026-10-09,https://example.com/p/79/387,Urban Explorer Kit #FestivePush #ad,13672,986,29
+79,Facebook,2026-11-14,https://example.com/p/79/388,Urban Explorer Kit #FestivePush #ad,25329,2092,135
+79,Facebook,2026-09-17,https://example.com/p/79/389,Urban Explorer Kit #FestivePush #ad,25203,1581,153
+80,Instagram,2026-06-08,https://example.com/p/80/390,Yoga Mat #SummerSale #ad,89993,6434,577
+80,Instagram,2026-04-17,https://example.com/p/80/391,Yoga Mat #SpringRefresh #ad,103502,6488,322
+80,Instagram,2026-10-16,https://example.com/p/80/392,Yoga Mat #FestivePush #ad,178659,7809,827
+81,Instagram,2026-10-29,https://example.com/p/81/393,Urban Explorer Kit #FestivePush #ad,8907,535,33
+81,Instagram,2026-10-13,https://example.com/p/81/394,Urban Explorer Kit #FestivePush #ad,8782,351,22
+81,Instagram,2026-09-29,https://example.com/p/81/395,Urban Explorer Kit #FestivePush #ad,19322,957,34
+81,Instagram,2026-06-13,https://example.com/p/81/396,Urban Explorer Kit #SummerSale #ad,6263,246,18
+81,Instagram,2026-06-14,https://example.com/p/81/397,Urban Explorer Kit #SummerSale #ad,12399,775,81
+81,Instagram,2026-05-31,https://example.com/p/81/398,Urban Explorer Kit #SummerSale #ad,16331,716,73
+81,Instagram,2026-05-24,https://example.com/p/81/399,Urban Explorer Kit #SummerSale #ad,22252,1132,33
+82,Instagram,2026-10-07,https://example.com/p/82/400,Gourmet Box #FestivePush #ad,12874,711,38
+82,Instagram,2026-11-06,https://example.com/p/82/401,Gourmet Box #FestivePush #ad,23923,1169,114
+83,Twitter,2026-05-21,https://example.com/p/83/402,Yoga Mat #SummerSale #ad,16138,833,58
+83,Twitter,2026-06-14,https://example.com/p/83/403,Yoga Mat #SummerSale #ad,36456,1945,164
+83,Twitter,2026-11-12,https://example.com/p/83/404,Pro-Fit Tracker #FestivePush #ad,32904,1505,109
+83,Twitter,2026-09-26,https://example.com/p/83/405,Pro-Fit Tracker #FestivePush #ad,51124,2670,117
+83,Twitter,2026-10-12,https://example.com/p/83/406,Pro-Fit Tracker #FestivePush #ad,25623,1481,158
+83,Twitter,2026-10-19,https://example.com/p/83/407,Pro-Fit Tracker #FestivePush #ad,40202,2253,251
+83,Twitter,2026-03-15,https://example.com/p/83/408,Yoga Mat #SpringRefresh #ad,51698,2800,247
+83,Twitter,2026-03-22,https://example.com/p/83/409,Yoga Mat #SpringRefresh #ad,15108,671,30
+83,Twitter,2026-03-10,https://example.com/p/83/410,Yoga Mat #SpringRefresh #ad,38082,1926,203
+84,Facebook,2026-03-12,https://example.com/p/84/411,Makeup Essentials #SpringRefresh #ad,24899,2795,290
+84,Facebook,2026-03-26,https://example.com/p/84/412,Makeup Essentials #SpringRefresh #ad,14934,1289,138
+85,Facebook,2026-03-04,https://example.com/p/85/413,Yoga Mat #SpringRefresh #ad,16520,586,56
+86,YouTube,2026-05-16,https://example.com/p/86/414,Smart Home Hub #SummerSale #ad,6727,439,31
+87,Twitter,2026-04-22,https://example.com/p/87/415,Urban Explorer Kit #SpringRefresh #ad,12087,705,31
+87,Twitter,2026-04-29,https://example.com/p/87/416,Urban Explorer Kit #SpringRefresh #ad,31430,1916,105
+87,Twitter,2026-04-15,https://example.com/p/87/417,Urban Explorer Kit #SpringRefresh #ad,10357,564,32
+87,Twitter,2026-07-09,https://example.com/p/87/418,Travel Pack #SummerSale #ad,21388,1053,43
+87,Twitter,2026-10-19,https://example.com/p/87/419,Travel Pack #FestivePush #ad,12802,628,57
+87,Twitter,2026-10-24,https://example.com/p/87/420,Travel Pack #FestivePush #ad,25255,1124,118
+88,Twitter,2026-04-15,https://example.com/p/88/421,Skincare Set #SpringRefresh #ad,13735,1374,135
+88,Twitter,2026-04-08,https://example.com/p/88/422,Skincare Set #SpringRefresh #ad,10570,781,33
+88,Twitter,2026-03-30,https://example.com/p/88/423,Skincare Set #SpringRefresh #ad,10774,882,61
+88,Twitter,2026-10-26,https://example.com/p/88/424,Skincare Set #FestivePush #ad,20103,1404,46
+88,Twitter,2026-10-10,https://example.com/p/88/425,Skincare Set #FestivePush #ad,19151,1135,35
+88,Twitter,2026-10-01,https://example.com/p/88/426,Skincare Set #FestivePush #ad,13031,991,74
+89,YouTube,2026-10-05,https://example.com/p/89/427,Makeup Essentials #FestivePush #ad,50088,2702,239
+89,YouTube,2026-09-27,https://example.com/p/89/428,Makeup Essentials #FestivePush #ad,119860,6780,797
+90,Facebook,2026-11-01,https://example.com/p/90/429,Healthy Snacks #FestivePush #ad,24041,1632,79
+91,YouTube,2026-05-22,https://example.com/p/91/430,Gourmet Box #SummerSale #ad,15879,575,38
+91,YouTube,2026-06-07,https://example.com/p/91/431,Gourmet Box #SummerSale #ad,18753,761,25
+91,YouTube,2026-07-11,https://example.com/p/91/432,Gourmet Box #SummerSale #ad,13467,507,39
+91,YouTube,2026-06-02,https://example.com/p/91/433,Gourmet Box #SummerSale #ad,14619,612,41
+91,YouTube,2026-03-09,https://example.com/p/91/434,Gourmet Box #SpringRefresh #ad,19498,633,58
+91,YouTube,2026-10-06,https://example.com/p/91/435,Healthy Snacks #FestivePush #ad,24020,1030,112
+92,Instagram,2026-09-19,https://example.com/p/92/436,Urban Explorer Kit #FestivePush #ad,37377,2082,81
+92,Instagram,2026-10-27,https://example.com/p/92/437,Urban Explorer Kit #FestivePush #ad,59499,4092,301
+92,Instagram,2026-06-07,https://example.com/p/92/438,Travel Pack #SummerSale #ad,26246,1316,59
+92,Instagram,2026-07-11,https://example.com/p/92/439,Travel Pack #SummerSale #ad,59359,2694,95
+92,Instagram,2026-05-21,https://example.com/p/92/440,Travel Pack #SummerSale #ad,64125,3109,349
+93,YouTube,2026-04-29,https://example.com/p/93/441,Pro-Fit Tracker #SpringRefresh #ad,16696,843,95
+93,YouTube,2026-04-26,https://example.com/p/93/442,Pro-Fit Tracker #SpringRefresh #ad,6784,465,41
+93,YouTube,2026-09-25,https://example.com/p/93/443,Pro-Fit Tracker #FestivePush #ad,6745,485,43
+94,Instagram,2026-11-07,https://example.com/p/94/444,Gadget Pro X #FestivePush #ad,97015,3735,205
+94,Instagram,2026-10-19,https://example.com/p/94/445,Gadget Pro X #FestivePush #ad,33397,1283,71
+94,Instagram,2026-09-30,https://example.com/p/94/446,Gadget Pro X #FestivePush #ad,103134,2560,163
+94,Instagram,2026-04-08,https://example.com/p/94/447,Smart Home Hub #SpringRefresh #ad,112502,4379,245
+94,Instagram,2026-03-28,https://example.com/p/94/448,Smart Home Hub #SpringRefresh #ad,78748,3270,381
+94,Instagram,2026-04-18,https://example.com/p/94/449,Smart Home Hub #SpringRefresh #ad,106569,3079,293
+94,Instagram,2026-04-18,https://example.com/p/94/450,Smart Home Hub #SpringRefresh #ad,100367,2504,265
+94,Instagram,2026-06-24,https://example.com/p/94/451,Gadget Pro X #SummerSale #ad,106363,3115,289
+94,Instagram,2026-06-27,https://example.com/p/94/452,Gadget Pro X #SummerSale #ad,65428,1669,96
+95,Twitter,2026-04-05,https://example.com/p/95/453,Smart Home Hub #SpringRefresh #ad,23062,1895,201
+95,Twitter,2026-04-24,https://example.com/p/95/454,Smart Home Hub #SpringRefresh #ad,21604,1722,119
+95,Twitter,2026-10-18,https://example.com/p/95/455,Gadget Pro X #FestivePush #ad,24607,1825,192
+95,Twitter,2026-06-20,https://example.com/p/95/456,Gadget Pro X #SummerSale #ad,25090,1485,105
+95,Twitter,2026-06-26,https://example.com/p/95/457,Gadget Pro X #SummerSale #ad,26902,1956,231
+95,Twitter,2026-05-16,https://example.com/p/95/458,Gadget Pro X #SummerSale #ad,12701,765,82
+96,Twitter,2026-09-22,https://example.com/p/96/459,Smart Home Hub #FestivePush #ad,48582,2075,82
+96,Twitter,2026-04-10,https://example.com/p/96/460,Smart Home Hub #SpringRefresh #ad,52022,2093,175
+96,Twitter,2026-04-04,https://example.com/p/96/461,Smart Home Hub #SpringRefresh #ad,37176,1653,111
+96,Twitter,2026-04-19,https://example.com/p/96/462,Smart Home Hub #SpringRefresh #ad,28599,1269,86
+96,Twitter,2026-04-17,https://example.com/p/96/463,Smart Home Hub #SpringRefresh #ad,23078,1066,118
+97,YouTube,2026-03-01,https://example.com/p/97/464,Gourmet Box #SpringRefresh #ad,3476,125,14
+97,YouTube,2026-03-18,https://example.com/p/97/465,Gourmet Box #SpringRefresh #ad,2423,78,6
+97,YouTube,2026-04-18,https://example.com/p/97/466,Gourmet Box #SpringRefresh #ad,4527,194,9
+97,YouTube,2026-04-20,https://example.com/p/97/467,Gourmet Box #SpringRefresh #ad,8538,354,13
+98,Facebook,2026-10-08,https://example.com/p/98/468,Pro-Fit Tracker #FestivePush #ad,39044,2157,203
+98,Facebook,2026-11-14,https://example.com/p/98/469,Pro-Fit Tracker #FestivePush #ad,18866,724,25
+98,Facebook,2026-10-06,https://example.com/p/98/470,Pro-Fit Tracker #FestivePush #ad,45903,2661,303
+98,Facebook,2026-10-12,https://example.com/p/98/471,Pro-Fit Tracker #FestivePush #ad,19316,722,63
+98,Facebook,2026-03-21,https://example.com/p/98/472,Yoga Mat #SpringRefresh #ad,44763,2621,216
+99,Twitter,2026-04-23,https://example.com/p/99/473,Gadget Pro X #SpringRefresh #ad,5596,246,8
+99,Twitter,2026-04-09,https://example.com/p/99/474,Gadget Pro X #SpringRefresh #ad,1686,110,12
+99,Twitter,2026-03-26,https://example.com/p/99/475,Gadget Pro X #SpringRefresh #ad,2836,133,9
+99,Twitter,2026-07-07,https://example.com/p/99/476,Gadget Pro X #SummerSale #ad,5295,247,17
+99,Twitter,2026-05-18,https://example.com/p/99/477,Gadget Pro X #SummerSale #ad,5445,249,25
+99,Twitter,2026-05-24,https://example.com/p/99/478,Gadget Pro X #SummerSale #ad,1598,119,14
+99,Twitter,2026-06-24,https://example.com/p/99/479,Gadget Pro X #SummerSale #ad,3755,207,24
+99,Twitter,2026-11-07,https://example.com/p/99/480,Smart Home Hub #FestivePush #ad,4353,244,26
+99,Twitter,2026-11-08,https://example.com/p/99/481,Smart Home Hub #FestivePush #ad,4658,313,29
+99,Twitter,2026-10-31,https://example.com/p/99/482,Smart Home Hub #FestivePush #ad,4232,254,10
+99,Twitter,2026-10-02,https://example.com/p/99/483,Smart Home Hub #FestivePush #ad,3699,264,25
+100,Instagram,2026-09-24,https://example.com/p/100/484,Smart Home Hub #FestivePush #ad,3343,207,17
+100,Instagram,2026-09-18,https://example.com/p/100/485,Smart Home Hub #FestivePush #ad,1199,84,3
+101,Instagram,2026-10-31,https://example.com/p/101/486,Healthy Snacks #FestivePush #ad,19174,1342,90
+102,Instagram,2026-03-10,https://example.com/p/102/487,Smart Home Hub #SpringRefresh #ad,9647,557,37
+102,Instagram,2026-04-09,https://example.com/p/102/488,Smart Home Hub #SpringRefresh #ad,12050,957,70
+102,Instagram,2026-09-19,https://example.com/p/102/489,Smart Home Hub #FestivePush #ad,7190,667,21
+102,Instagram,2026-10-13,https://example.com/p/102/490,Smart Home Hub #FestivePush #ad,9867,776,69
+102,Instagram,2026-07-11,https://example.com/p/102/491,Gadget Pro X #SummerSale #ad,5821,426,22
+103,Instagram,2026-11-03,https://example.com/p/103/492,Gadget Pro X #FestivePush #ad,29060,2298,260
+103,Instagram,2026-10-02,https://example.com/p/103/493,Gadget Pro X #FestivePush #ad,37522,2685,181
+103,Instagram,2026-11-10,https://example.com/p/103/494,Gadget Pro X #FestivePush #ad,41183,3766,363
+104,Instagram,2026-07-11,https://example.com/p/104/495,Gadget Pro X #SummerSale #ad,168583,4125,207
+104,Instagram,2026-06-09,https://example.com/p/104/496,Gadget Pro X #SummerSale #ad,344753,8034,602
+104,Instagram,2026-09-20,https://example.com/p/104/497,Gadget Pro X #FestivePush #ad,153059,5738,622
+104,Instagram,2026-10-11,https://example.com/p/104/498,Gadget Pro X #FestivePush #ad,224099,8229,750
+104,Instagram,2026-10-25,https://example.com/p/104/499,Gadget Pro X #FestivePush #ad,370494,10265,636
+104,Instagram,2026-10-26,https://example.com/p/104/500,Gadget Pro X #FestivePush #ad,413529,9707,831
+104,Instagram,2026-03-31,https://example.com/p/104/501,Gadget Pro X #SpringRefresh #ad,108044,2328,258
+104,Instagram,2026-03-13,https://example.com/p/104/502,Gadget Pro X #SpringRefresh #ad,293688,8811,811
+104,Instagram,2026-04-26,https://example.com/p/104/503,Gadget Pro X #SpringRefresh #ad,220774,5932,480
+104,Instagram,2026-04-20,https://example.com/p/104/504,Gadget Pro X #SpringRefresh #ad,145343,3788,164
+105,YouTube,2026-04-07,https://example.com/p/105/505,Travel Pack #SpringRefresh #ad,10912,605,36
+105,YouTube,2026-03-12,https://example.com/p/105/506,Travel Pack #SpringRefresh #ad,10360,569,23
+106,Facebook,2026-04-07,https://example.com/p/106/507,Yoga Mat #SpringRefresh #ad,7160,297,29
+106,Facebook,2026-04-15,https://example.com/p/106/508,Yoga Mat #SpringRefresh #ad,15452,1038,65
+106,Facebook,2026-03-25,https://example.com/p/106/509,Yoga Mat #SpringRefresh #ad,6463,268,12
+106,Facebook,2026-04-07,https://example.com/p/106/510,Yoga Mat #SpringRefresh #ad,13433,942,95
+106,Facebook,2026-09-19,https://example.com/p/106/511,Yoga Mat #FestivePush #ad,16517,672,78
+107,Instagram,2026-03-06,https://example.com/p/107/512,Yoga Mat #SpringRefresh #ad,23349,987,117
+107,Instagram,2026-10-22,https://example.com/p/107/513,Yoga Mat #FestivePush #ad,44096,1969,201
+107,Instagram,2026-10-22,https://example.com/p/107/514,Yoga Mat #FestivePush #ad,19418,997,108
+107,Instagram,2026-10-06,https://example.com/p/107/515,Yoga Mat #FestivePush #ad,39839,1547,180
+107,Instagram,2026-09-18,https://example.com/p/107/516,Yoga Mat #FestivePush #ad,11599,395,44
+108,Facebook,2026-09-23,https://example.com/p/108/517,Makeup Essentials #FestivePush #ad,27750,722,30
+108,Facebook,2026-11-05,https://example.com/p/108/518,Makeup Essentials #FestivePush #ad,48119,1960,91
+108,Facebook,2026-10-21,https://example.com/p/108/519,Makeup Essentials #FestivePush #ad,26030,1160,81
+108,Facebook,2026-10-16,https://example.com/p/108/520,Makeup Essentials #FestivePush #ad,35293,1275,140
+108,Facebook,2026-03-15,https://example.com/p/108/521,Makeup Essentials #SpringRefresh #ad,26335,1111,84
+108,Facebook,2026-04-02,https://example.com/p/108/522,Makeup Essentials #SpringRefresh #ad,58024,1587,159
+108,Facebook,2026-04-20,https://example.com/p/108/523,Makeup Essentials #SpringRefresh #ad,34265,1534,56
+108,Facebook,2026-07-06,https://example.com/p/108/524,Skincare Set #SummerSale #ad,18278,788,94
+109,Twitter,2026-10-17,https://example.com/p/109/525,Gadget Pro X #FestivePush #ad,12927,803,58
+109,Twitter,2026-10-21,https://example.com/p/109/526,Gadget Pro X #FestivePush #ad,13444,735,22
+109,Twitter,2026-11-06,https://example.com/p/109/527,Gadget Pro X #FestivePush #ad,22255,1949,86
+109,Twitter,2026-11-07,https://example.com/p/109/528,Gadget Pro X #FestivePush #ad,26444,1556,66
+109,Twitter,2026-04-22,https://example.com/p/109/529,Smart Home Hub #SpringRefresh #ad,8338,673,63
+110,Facebook,2026-06-04,https://example.com/p/110/530,Healthy Snacks #SummerSale #ad,15118,780,66
+110,Facebook,2026-06-21,https://example.com/p/110/531,Healthy Snacks #SummerSale #ad,24482,1564,94
+110,Facebook,2026-07-06,https://example.com/p/110/532,Healthy Snacks #SummerSale #ad,15063,541,61
+110,Facebook,2026-07-14,https://example.com/p/110/533,Healthy Snacks #SummerSale #ad,24171,1084,111
+111,YouTube,2026-07-10,https://example.com/p/111/534,Healthy Snacks #SummerSale #ad,28959,934,28
+111,YouTube,2026-06-14,https://example.com/p/111/535,Healthy Snacks #SummerSale #ad,67099,1970,170
+111,YouTube,2026-04-02,https://example.com/p/111/536,Gourmet Box #SpringRefresh #ad,40302,835,62
+111,YouTube,2026-11-05,https://example.com/p/111/537,Gourmet Box #FestivePush #ad,66164,2177,235
+111,YouTube,2026-10-30,https://example.com/p/111/538,Gourmet Box #FestivePush #ad,30681,730,35
+112,Instagram,2026-06-08,https://example.com/p/112/539,Pro-Fit Tracker #SummerSale #ad,37242,2003,195
+112,Instagram,2026-05-30,https://example.com/p/112/540,Pro-Fit Tracker #SummerSale #ad,27013,1762,135
+112,Instagram,2026-07-05,https://example.com/p/112/541,Pro-Fit Tracker #SummerSale #ad,56139,2731,113
+112,Instagram,2026-03-18,https://example.com/p/112/542,Yoga Mat #SpringRefresh #ad,23959,1421,93
+112,Instagram,2026-04-12,https://example.com/p/112/543,Yoga Mat #SpringRefresh #ad,26171,1762,149
+112,Instagram,2026-03-10,https://example.com/p/112/544,Yoga Mat #SpringRefresh #ad,50009,3632,341
+112,Instagram,2026-03-24,https://example.com/p/112/545,Yoga Mat #SpringRefresh #ad,19553,1385,157
+112,Instagram,2026-10-16,https://example.com/p/112/546,Pro-Fit Tracker #FestivePush #ad,58728,2545,136
+112,Instagram,2026-10-17,https://example.com/p/112/547,Pro-Fit Tracker #FestivePush #ad,31558,2304,158
+112,Instagram,2026-11-02,https://example.com/p/112/548,Pro-Fit Tracker #FestivePush #ad,22469,1575,74
+113,Twitter,2026-05-15,https://example.com/p/113/549,Travel Pack #SummerSale #ad,3857,287,10
+113,Twitter,2026-06-19,https://example.com/p/113/550,Travel Pack #SummerSale #ad,8427,494,40
+113,Twitter,2026-05-15,https://example.com/p/113/551,Travel Pack #SummerSale #ad,6668,614,35
+113,Twitter,2026-07-06,https://example.com/p/113/552,Travel Pack #SummerSale #ad,7209,565,48
+114,Instagram,2026-03-10,https://example.com/p/114/553,Gadget Pro X #SpringRefresh #ad,18507,1128,100
+114,Instagram,2026-03-27,https://example.com/p/114/554,Gadget Pro X #SpringRefresh #ad,32403,2313,243
+114,Instagram,2026-04-10,https://example.com/p/114/555,Gadget Pro X #SpringRefresh #ad,32005,2167,120
+114,Instagram,2026-04-04,https://example.com/p/114/556,Gadget Pro X #SpringRefresh #ad,17923,898,38
+115,Instagram,2026-11-11,https://example.com/p/115/557,Skincare Set #FestivePush #ad,35389,2275,71
+115,Instagram,2026-04-24,https://example.com/p/115/558,Skincare Set #SpringRefresh #ad,27648,1755,189
+115,Instagram,2026-04-23,https://example.com/p/115/559,Skincare Set #SpringRefresh #ad,24034,1418,45
+115,Instagram,2026-04-05,https://example.com/p/115/560,Skincare Set #SpringRefresh #ad,17322,761,83
+116,Twitter,2026-05-21,https://example.com/p/116/561,Skincare Set #SummerSale #ad,9541,915,87
+116,Twitter,2026-06-30,https://example.com/p/116/562,Skincare Set #SummerSale #ad,10797,781,33
+116,Twitter,2026-04-03,https://example.com/p/116/563,Skincare Set #SpringRefresh #ad,9149,614,26
+116,Twitter,2026-09-25,https://example.com/p/116/564,Skincare Set #FestivePush #ad,5150,567,35
+116,Twitter,2026-10-21,https://example.com/p/116/565,Skincare Set #FestivePush #ad,7079,491,48
+116,Twitter,2026-10-03,https://example.com/p/116/566,Skincare Set #FestivePush #ad,9203,953,40
+116,Twitter,2026-10-09,https://example.com/p/116/567,Skincare Set #FestivePush #ad,10491,1018,109
+117,Twitter,2026-06-05,https://example.com/p/117/568,Makeup Essentials #SummerSale #ad,21240,1011,91
+117,Twitter,2026-03-09,https://example.com/p/117/569,Skincare Set #SpringRefresh #ad,24187,1536,60
+117,Twitter,2026-03-12,https://example.com/p/117/570,Skincare Set #SpringRefresh #ad,29213,1312,157
+117,Twitter,2026-10-07,https://example.com/p/117/571,Skincare Set #FestivePush #ad,23952,1285,43
+117,Twitter,2026-09-20,https://example.com/p/117/572,Skincare Set #FestivePush #ad,20508,1387,123
+117,Twitter,2026-11-02,https://example.com/p/117/573,Skincare Set #FestivePush #ad,37456,1786,153
+118,Instagram,2026-04-28,https://example.com/p/118/574,Gourmet Box #SpringRefresh #ad,11399,1100,67
+118,Instagram,2026-03-13,https://example.com/p/118/575,Gourmet Box #SpringRefresh #ad,10579,936,49
+118,Instagram,2026-04-16,https://example.com/p/118/576,Gourmet Box #SpringRefresh #ad,11695,1108,68
+118,Instagram,2026-03-12,https://example.com/p/118/577,Gourmet Box #SpringRefresh #ad,11449,1448,49
+118,Instagram,2026-07-07,https://example.com/p/118/578,Gourmet Box #SummerSale #ad,9610,1224,140
+118,Instagram,2026-05-17,https://example.com/p/118/579,Gourmet Box #SummerSale #ad,7785,857,63
+118,Instagram,2026-09-27,https://example.com/p/118/580,Gourmet Box #FestivePush #ad,7214,555,30
+118,Instagram,2026-11-06,https://example.com/p/118/581,Gourmet Box #FestivePush #ad,11464,1288,89
+118,Instagram,2026-09-22,https://example.com/p/118/582,Gourmet Box #FestivePush #ad,6816,903,60
+118,Instagram,2026-09-19,https://example.com/p/118/583,Gourmet Box #FestivePush #ad,11738,1075,74
+119,Instagram,2026-03-07,https://example.com/p/119/584,Urban Explorer Kit #SpringRefresh #ad,84509,3466,111
+120,Facebook,2026-07-10,https://example.com/p/120/585,Skincare Set #SummerSale #ad,30054,2250,250
+120,Facebook,2026-10-28,https://example.com/p/120/586,Makeup Essentials #FestivePush #ad,26505,1905,194
+120,Facebook,2026-09-26,https://example.com/p/120/587,Makeup Essentials #FestivePush #ad,29770,1845,202
+120,Facebook,2026-04-13,https://example.com/p/120/588,Skincare Set #SpringRefresh #ad,16275,831,75
+121,Instagram,2026-09-18,https://example.com/p/121/589,Pro-Fit Tracker #FestivePush #ad,37010,2130,134
+121,Instagram,2026-11-10,https://example.com/p/121/590,Pro-Fit Tracker #FestivePush #ad,27018,1237,38
+121,Instagram,2026-10-28,https://example.com/p/121/591,Pro-Fit Tracker #FestivePush #ad,25641,2063,236
+121,Instagram,2026-04-22,https://example.com/p/121/592,Yoga Mat #SpringRefresh #ad,28970,1510,88
+121,Instagram,2026-04-02,https://example.com/p/121/593,Yoga Mat #SpringRefresh #ad,34141,2615,105
+121,Instagram,2026-04-09,https://example.com/p/121/594,Yoga Mat #SpringRefresh #ad,10636,686,79
+121,Instagram,2026-06-10,https://example.com/p/121/595,Pro-Fit Tracker #SummerSale #ad,16096,1312,45
+121,Instagram,2026-06-15,https://example.com/p/121/596,Pro-Fit Tracker #SummerSale #ad,36205,2528,285
+121,Instagram,2026-06-09,https://example.com/p/121/597,Pro-Fit Tracker #SummerSale #ad,20821,1077,78
+122,Twitter,2026-03-08,https://example.com/p/122/598,Makeup Essentials #SpringRefresh #ad,13503,489,24
+122,Twitter,2026-03-22,https://example.com/p/122/599,Makeup Essentials #SpringRefresh #ad,16408,861,82
+122,Twitter,2026-11-08,https://example.com/p/122/600,Makeup Essentials #FestivePush #ad,9422,477,27
+122,Twitter,2026-05-21,https://example.com/p/122/601,Makeup Essentials #SummerSale #ad,7526,249,10
+122,Twitter,2026-05-22,https://example.com/p/122/602,Makeup Essentials #SummerSale #ad,10970,403,47
+122,Twitter,2026-06-15,https://example.com/p/122/603,Makeup Essentials #SummerSale #ad,15178,782,53
+123,Instagram,2026-05-17,https://example.com/p/123/604,Travel Pack #SummerSale #ad,13583,762,45
+124,Twitter,2026-10-04,https://example.com/p/124/605,Skincare Set #FestivePush #ad,2847,266,9
+124,Twitter,2026-11-04,https://example.com/p/124/606,Skincare Set #FestivePush #ad,2204,246,25
+124,Twitter,2026-03-26,https://example.com/p/124/607,Skincare Set #SpringRefresh #ad,1238,89,4
+124,Twitter,2026-03-04,https://example.com/p/124/608,Skincare Set #SpringRefresh #ad,2735,176,19
+124,Twitter,2026-04-21,https://example.com/p/124/609,Skincare Set #SpringRefresh #ad,3636,284,19
+125,Instagram,2026-05-31,https://example.com/p/125/610,Healthy Snacks #SummerSale #ad,3977,359,39
+126,YouTube,2026-10-04,https://example.com/p/126/611,Makeup Essentials #FestivePush #ad,21780,789,30
+126,YouTube,2026-03-29,https://example.com/p/126/612,Skincare Set #SpringRefresh #ad,31033,978,111
+126,YouTube,2026-06-26,https://example.com/p/126/613,Makeup Essentials #SummerSale #ad,51404,1990,135
+126,YouTube,2026-05-23,https://example.com/p/126/614,Makeup Essentials #SummerSale #ad,20948,930,32
+126,YouTube,2026-07-14,https://example.com/p/126/615,Makeup Essentials #SummerSale #ad,15782,580,69
+127,Instagram,2026-07-07,https://example.com/p/127/616,Healthy Snacks #SummerSale #ad,1015,165,12
+127,Instagram,2026-05-22,https://example.com/p/127/617,Healthy Snacks #SummerSale #ad,3026,433,30
+127,Instagram,2026-06-19,https://example.com/p/127/618,Healthy Snacks #SummerSale #ad,3224,682,41
+127,Instagram,2026-11-05,https://example.com/p/127/619,Gourmet Box #FestivePush #ad,994,136,13
+127,Instagram,2026-10-17,https://example.com/p/127/620,Gourmet Box #FestivePush #ad,1768,210,22
+127,Instagram,2026-09-22,https://example.com/p/127/621,Gourmet Box #FestivePush #ad,3120,465,17
+127,Instagram,2026-03-17,https://example.com/p/127/622,Healthy Snacks #SpringRefresh #ad,1686,234,22
+127,Instagram,2026-03-12,https://example.com/p/127/623,Healthy Snacks #SpringRefresh #ad,990,174,19
+127,Instagram,2026-04-16,https://example.com/p/127/624,Healthy Snacks #SpringRefresh #ad,1381,193,22
+128,YouTube,2026-09-19,https://example.com/p/128/625,Urban Explorer Kit #FestivePush #ad,39813,2179,85
+128,YouTube,2026-11-14,https://example.com/p/128/626,Urban Explorer Kit #FestivePush #ad,78502,4151,366
+128,YouTube,2026-10-03,https://example.com/p/128/627,Urban Explorer Kit #FestivePush #ad,60354,2816,102
+128,YouTube,2026-03-03,https://example.com/p/128/628,Travel Pack #SpringRefresh #ad,27272,1055,35
+128,YouTube,2026-03-08,https://example.com/p/128/629,Travel Pack #SpringRefresh #ad,33730,1947,66
+128,YouTube,2026-03-02,https://example.com/p/128/630,Travel Pack #SpringRefresh #ad,45742,1928,183
+128,YouTube,2026-03-26,https://example.com/p/128/631,Travel Pack #SpringRefresh #ad,40842,2356,200
+129,Twitter,2026-03-20,https://example.com/p/129/632,Healthy Snacks #SpringRefresh #ad,4958,364,36
+129,Twitter,2026-03-30,https://example.com/p/129/633,Healthy Snacks #SpringRefresh #ad,3877,259,28
+129,Twitter,2026-05-28,https://example.com/p/129/634,Healthy Snacks #SummerSale #ad,4439,208,6
+129,Twitter,2026-05-30,https://example.com/p/129/635,Healthy Snacks #SummerSale #ad,4436,257,18
+129,Twitter,2026-05-21,https://example.com/p/129/636,Healthy Snacks #SummerSale #ad,4435,333,11
+129,Twitter,2026-07-14,https://example.com/p/129/637,Healthy Snacks #SummerSale #ad,4165,346,36
+129,Twitter,2026-10-19,https://example.com/p/129/638,Gourmet Box #FestivePush #ad,4327,333,22
+130,Instagram,2026-09-20,https://example.com/p/130/639,Smart Home Hub #FestivePush #ad,67542,1805,171
+130,Instagram,2026-11-03,https://example.com/p/130/640,Smart Home Hub #FestivePush #ad,53950,1874,103
+130,Instagram,2026-10-01,https://example.com/p/130/641,Smart Home Hub #FestivePush #ad,43469,960,45
+130,Instagram,2026-11-03,https://example.com/p/130/642,Smart Home Hub #FestivePush #ad,64995,1801,120
+130,Instagram,2026-07-01,https://example.com/p/130/643,Smart Home Hub #SummerSale #ad,65096,2210,143
+130,Instagram,2026-06-08,https://example.com/p/130/644,Smart Home Hub #SummerSale #ad,50550,1714,55
+130,Instagram,2026-05-25,https://example.com/p/130/645,Smart Home Hub #SummerSale #ad,82258,2817,322
+130,Instagram,2026-05-19,https://example.com/p/130/646,Smart Home Hub #SummerSale #ad,46111,1531,101
+130,Instagram,2026-03-23,https://example.com/p/130/647,Smart Home Hub #SpringRefresh #ad,39637,1146,95
+130,Instagram,2026-03-01,https://example.com/p/130/648,Smart Home Hub #SpringRefresh #ad,74051,1875,170
+130,Instagram,2026-03-04,https://example.com/p/130/649,Smart Home Hub #SpringRefresh #ad,48003,1576,128
+130,Instagram,2026-03-26,https://example.com/p/130/650,Smart Home Hub #SpringRefresh #ad,21122,603,31
+131,Instagram,2026-05-15,https://example.com/p/131/651,Travel Pack #SummerSale #ad,12046,960,46
+132,Twitter,2026-05-16,https://example.com/p/132/652,Gadget Pro X #SummerSale #ad,70988,4013,317
+132,Twitter,2026-06-18,https://example.com/p/132/653,Gadget Pro X #SummerSale #ad,51904,1768,141
+133,YouTube,2026-10-19,https://example.com/p/133/654,Healthy Snacks #FestivePush #ad,28466,1372,84
+133,YouTube,2026-06-17,https://example.com/p/133/655,Gourmet Box #SummerSale #ad,32855,1036,57
+133,YouTube,2026-05-18,https://example.com/p/133/656,Gourmet Box #SummerSale #ad,12836,696,72
+133,YouTube,2026-05-28,https://example.com/p/133/657,Gourmet Box #SummerSale #ad,10509,452,51
+133,YouTube,2026-04-25,https://example.com/p/133/658,Gourmet Box #SpringRefresh #ad,15995,900,67
+134,Instagram,2026-11-09,https://example.com/p/134/659,Urban Explorer Kit #FestivePush #ad,5146,561,32
+134,Instagram,2026-10-29,https://example.com/p/134/660,Urban Explorer Kit #FestivePush #ad,2968,222,19
+134,Instagram,2026-11-09,https://example.com/p/134/661,Urban Explorer Kit #FestivePush #ad,6280,503,21
+134,Instagram,2026-06-18,https://example.com/p/134/662,Urban Explorer Kit #SummerSale #ad,3553,391,31
+134,Instagram,2026-03-02,https://example.com/p/134/663,Urban Explorer Kit #SpringRefresh #ad,1849,191,19
+134,Instagram,2026-04-01,https://example.com/p/134/664,Urban Explorer Kit #SpringRefresh #ad,5160,453,41
+134,Instagram,2026-04-11,https://example.com/p/134/665,Urban Explorer Kit #SpringRefresh #ad,4978,422,34
+134,Instagram,2026-03-15,https://example.com/p/134/666,Urban Explorer Kit #SpringRefresh #ad,4574,498,21
+135,YouTube,2026-07-13,https://example.com/p/135/667,Yoga Mat #SummerSale #ad,41056,1638,141
+135,YouTube,2026-04-22,https://example.com/p/135/668,Yoga Mat #SpringRefresh #ad,131478,5098,516
+135,YouTube,2026-03-12,https://example.com/p/135/669,Yoga Mat #SpringRefresh #ad,90955,2179,162
+136,YouTube,2026-04-19,https://example.com/p/136/670,Healthy Snacks #SpringRefresh #ad,110121,4430,508
+136,YouTube,2026-04-02,https://example.com/p/136/671,Healthy Snacks #SpringRefresh #ad,58679,3212,325
+136,YouTube,2026-04-24,https://example.com/p/136/672,Healthy Snacks #SpringRefresh #ad,135246,6639,495
+136,YouTube,2026-03-29,https://example.com/p/136/673,Healthy Snacks #SpringRefresh #ad,85169,3644,210
+136,YouTube,2026-05-19,https://example.com/p/136/674,Healthy Snacks #SummerSale #ad,56298,2947,173
+136,YouTube,2026-11-10,https://example.com/p/136/675,Healthy Snacks #FestivePush #ad,122023,4974,259
+136,YouTube,2026-10-11,https://example.com/p/136/676,Healthy Snacks #FestivePush #ad,163783,8451,970
+137,Facebook,2026-04-23,https://example.com/p/137/677,Urban Explorer Kit #SpringRefresh #ad,30898,1891,112
+137,Facebook,2026-04-29,https://example.com/p/137/678,Urban Explorer Kit #SpringRefresh #ad,20175,1143,109
+137,Facebook,2026-03-22,https://example.com/p/137/679,Urban Explorer Kit #SpringRefresh #ad,31105,1611,81
+137,Facebook,2026-04-14,https://example.com/p/137/680,Urban Explorer Kit #SpringRefresh #ad,13077,552,42
+137,Facebook,2026-05-27,https://example.com/p/137/681,Travel Pack #SummerSale #ad,24675,1009,61
+137,Facebook,2026-06-20,https://example.com/p/137/682,Travel Pack #SummerSale #ad,23970,838,75
+137,Facebook,2026-05-18,https://example.com/p/137/683,Travel Pack #SummerSale #ad,31680,1129,74
+137,Facebook,2026-06-28,https://example.com/p/137/684,Travel Pack #SummerSale #ad,29329,1578,122
+137,Facebook,2026-10-05,https://example.com/p/137/685,Urban Explorer Kit #FestivePush #ad,24862,1189,139
+137,Facebook,2026-09-18,https://example.com/p/137/686,Urban Explorer Kit #FestivePush #ad,26807,1084,62
+137,Facebook,2026-11-08,https://example.com/p/137/687,Urban Explorer Kit #FestivePush #ad,14535,688,66
+137,Facebook,2026-10-15,https://example.com/p/137/688,Urban Explorer Kit #FestivePush #ad,32819,1497,103
+138,Instagram,2026-05-23,https://example.com/p/138/689,Skincare Set #SummerSale #ad,20383,1128,61
+138,Instagram,2026-05-29,https://example.com/p/138/690,Skincare Set #SummerSale #ad,14492,799,55
+139,Twitter,2026-10-22,https://example.com/p/139/691,Skincare Set #FestivePush #ad,17065,1766,203
+139,Twitter,2026-09-30,https://example.com/p/139/692,Skincare Set #FestivePush #ad,21208,1254,148
+139,Twitter,2026-09-17,https://example.com/p/139/693,Skincare Set #FestivePush #ad,21261,2000,176
+139,Twitter,2026-03-30,https://example.com/p/139/694,Makeup Essentials #SpringRefresh #ad,7797,589,63
+139,Twitter,2026-03-24,https://example.com/p/139/695,Makeup Essentials #SpringRefresh #ad,23512,1629,95
+139,Twitter,2026-03-30,https://example.com/p/139/696,Makeup Essentials #SpringRefresh #ad,17931,1817,82
+139,Twitter,2026-03-21,https://example.com/p/139/697,Makeup Essentials #SpringRefresh #ad,29895,2106,120
+139,Twitter,2026-06-16,https://example.com/p/139/698,Skincare Set #SummerSale #ad,29030,2248,258
+139,Twitter,2026-05-17,https://example.com/p/139/699,Skincare Set #SummerSale #ad,19036,1115,70
+139,Twitter,2026-07-10,https://example.com/p/139/700,Skincare Set #SummerSale #ad,12916,1304,79
+139,Twitter,2026-07-11,https://example.com/p/139/701,Skincare Set #SummerSale #ad,17575,1386,72
+140,YouTube,2026-09-22,https://example.com/p/140/702,Yoga Mat #FestivePush #ad,5031,749,80
+141,Twitter,2026-03-10,https://example.com/p/141/703,Skincare Set #SpringRefresh #ad,49318,1177,126
+141,Twitter,2026-04-24,https://example.com/p/141/704,Skincare Set #SpringRefresh #ad,52675,2137,187
+141,Twitter,2026-04-20,https://example.com/p/141/705,Skincare Set #SpringRefresh #ad,95622,3895,220
+142,Instagram,2026-06-01,https://example.com/p/142/706,Travel Pack #SummerSale #ad,7236,443,37
+142,Instagram,2026-06-21,https://example.com/p/142/707,Travel Pack #SummerSale #ad,8118,429,27
+143,Twitter,2026-11-10,https://example.com/p/143/708,Travel Pack #FestivePush #ad,25406,908,42
+144,Twitter,2026-04-27,https://example.com/p/144/709,Gadget Pro X #SpringRefresh #ad,14053,1564,56
+144,Twitter,2026-03-26,https://example.com/p/144/710,Gadget Pro X #SpringRefresh #ad,7016,546,21
+144,Twitter,2026-03-26,https://example.com/p/144/711,Gadget Pro X #SpringRefresh #ad,4018,393,13
+144,Twitter,2026-03-02,https://example.com/p/144/712,Gadget Pro X #SpringRefresh #ad,14829,1289,45
+144,Twitter,2026-11-04,https://example.com/p/144/713,Smart Home Hub #FestivePush #ad,11657,1181,62
+144,Twitter,2026-11-12,https://example.com/p/144/714,Smart Home Hub #FestivePush #ad,9848,679,78
+144,Twitter,2026-10-01,https://example.com/p/144/715,Smart Home Hub #FestivePush #ad,7824,571,24
+144,Twitter,2026-09-20,https://example.com/p/144/716,Smart Home Hub #FestivePush #ad,8770,638,25
+145,Instagram,2026-05-27,https://example.com/p/145/717,Smart Home Hub #SummerSale #ad,4743,213,23
+145,Instagram,2026-05-27,https://example.com/p/145/718,Smart Home Hub #SummerSale #ad,10162,638,42
+145,Instagram,2026-04-21,https://example.com/p/145/719,Gadget Pro X #SpringRefresh #ad,11235,705,72
+145,Instagram,2026-04-29,https://example.com/p/145/720,Gadget Pro X #SpringRefresh #ad,14283,629,60
+146,Instagram,2026-11-01,https://example.com/p/146/721,Gourmet Box #FestivePush #ad,7914,525,21
+146,Instagram,2026-11-12,https://example.com/p/146/722,Gourmet Box #FestivePush #ad,6408,569,40
+146,Instagram,2026-11-09,https://example.com/p/146/723,Gourmet Box #FestivePush #ad,3383,191,8
+146,Instagram,2026-10-29,https://example.com/p/146/724,Gourmet Box #FestivePush #ad,5355,342,22
+147,Facebook,2026-05-25,https://example.com/p/147/725,Yoga Mat #SummerSale #ad,95648,4316,318
+147,Facebook,2026-07-10,https://example.com/p/147/726,Yoga Mat #SummerSale #ad,110532,5017,316
+147,Facebook,2026-05-26,https://example.com/p/147/727,Yoga Mat #SummerSale #ad,74577,3286,121
+147,Facebook,2026-05-20,https://example.com/p/147/728,Yoga Mat #SummerSale #ad,134149,5983,262
+147,Facebook,2026-10-07,https://example.com/p/147/729,Yoga Mat #FestivePush #ad,127946,4120,314
+147,Facebook,2026-04-23,https://example.com/p/147/730,Pro-Fit Tracker #SpringRefresh #ad,84890,3282,223
+147,Facebook,2026-04-27,https://example.com/p/147/731,Pro-Fit Tracker #SpringRefresh #ad,89153,2933,216
+147,Facebook,2026-04-02,https://example.com/p/147/732,Pro-Fit Tracker #SpringRefresh #ad,66870,2444,265
+148,Twitter,2026-03-01,https://example.com/p/148/733,Skincare Set #SpringRefresh #ad,26297,1003,77
+148,Twitter,2026-03-12,https://example.com/p/148/734,Skincare Set #SpringRefresh #ad,16705,652,65
+148,Twitter,2026-03-27,https://example.com/p/148/735,Skincare Set #SpringRefresh #ad,19240,713,43
+148,Twitter,2026-05-21,https://example.com/p/148/736,Makeup Essentials #SummerSale #ad,11546,458,16
+148,Twitter,2026-06-22,https://example.com/p/148/737,Makeup Essentials #SummerSale #ad,25185,1398,157
+148,Twitter,2026-05-16,https://example.com/p/148/738,Makeup Essentials #SummerSale #ad,7981,408,27
+148,Twitter,2026-07-11,https://example.com/p/148/739,Makeup Essentials #SummerSale #ad,20643,1117,111
+149,Instagram,2026-03-09,https://example.com/p/149/740,Healthy Snacks #SpringRefresh #ad,78464,2628,227
+149,Instagram,2026-03-10,https://example.com/p/149/741,Healthy Snacks #SpringRefresh #ad,87234,2498,181
+149,Instagram,2026-03-22,https://example.com/p/149/742,Healthy Snacks #SpringRefresh #ad,50811,1402,84
+149,Instagram,2026-03-17,https://example.com/p/149/743,Healthy Snacks #SpringRefresh #ad,41100,1536,146
+149,Instagram,2026-05-15,https://example.com/p/149/744,Gourmet Box #SummerSale #ad,89039,2815,165
+149,Instagram,2026-07-07,https://example.com/p/149/745,Gourmet Box #SummerSale #ad,59066,1627,69
+149,Instagram,2026-10-17,https://example.com/p/149/746,Healthy Snacks #FestivePush #ad,97385,3800,439
+149,Instagram,2026-10-07,https://example.com/p/149/747,Healthy Snacks #FestivePush #ad,40783,1081,125
+150,Twitter,2026-04-28,https://example.com/p/150/748,Healthy Snacks #SpringRefresh #ad,16900,826,27
+150,Twitter,2026-04-08,https://example.com/p/150/749,Healthy Snacks #SpringRefresh #ad,28988,1853,106
+150,Twitter,2026-03-06,https://example.com/p/150/750,Healthy Snacks #SpringRefresh #ad,29680,1085,43
+150,Twitter,2026-04-06,https://example.com/p/150/751,Healthy Snacks #SpringRefresh #ad,34214,2133,133
+151,Instagram,2026-10-14,https://example.com/p/151/752,Makeup Essentials #FestivePush #ad,9514,406,43
+151,Instagram,2026-11-04,https://example.com/p/151/753,Makeup Essentials #FestivePush #ad,8655,357,18
+151,Instagram,2026-09-21,https://example.com/p/151/754,Makeup Essentials #FestivePush #ad,7739,294,17
+151,Instagram,2026-09-27,https://example.com/p/151/755,Makeup Essentials #FestivePush #ad,5395,239,16
+151,Instagram,2026-07-08,https://example.com/p/151/756,Makeup Essentials #SummerSale #ad,6411,180,12
+151,Instagram,2026-06-10,https://example.com/p/151/757,Makeup Essentials #SummerSale #ad,6038,285,20
+151,Instagram,2026-05-28,https://example.com/p/151/758,Makeup Essentials #SummerSale #ad,4599,161,8
+152,YouTube,2026-05-22,https://example.com/p/152/759,Gourmet Box #SummerSale #ad,9879,491,54
+152,YouTube,2026-06-08,https://example.com/p/152/760,Gourmet Box #SummerSale #ad,13239,486,29
+152,YouTube,2026-05-22,https://example.com/p/152/761,Gourmet Box #SummerSale #ad,10965,457,50
+152,YouTube,2026-11-11,https://example.com/p/152/762,Gourmet Box #FestivePush #ad,24077,879,100
+152,YouTube,2026-10-08,https://example.com/p/152/763,Gourmet Box #FestivePush #ad,19534,972,114
+152,YouTube,2026-11-07,https://example.com/p/152/764,Gourmet Box #FestivePush #ad,10777,493,42
+153,Facebook,2026-07-13,https://example.com/p/153/765,Yoga Mat #SummerSale #ad,10317,525,19
+153,Facebook,2026-07-05,https://example.com/p/153/766,Yoga Mat #SummerSale #ad,17638,913,30
+154,YouTube,2026-10-13,https://example.com/p/154/767,Travel Pack #FestivePush #ad,30203,1445,170
+154,YouTube,2026-10-04,https://example.com/p/154/768,Travel Pack #FestivePush #ad,12769,633,34
+154,YouTube,2026-06-01,https://example.com/p/154/769,Urban Explorer Kit #SummerSale #ad,10135,701,53
+154,YouTube,2026-05-26,https://example.com/p/154/770,Urban Explorer Kit #SummerSale #ad,25184,1089,109
+155,Instagram,2026-11-03,https://example.com/p/155/771,Urban Explorer Kit #FestivePush #ad,20182,1149,101
+155,Instagram,2026-11-05,https://example.com/p/155/772,Urban Explorer Kit #FestivePush #ad,10949,563,22
+155,Instagram,2026-10-02,https://example.com/p/155/773,Urban Explorer Kit #FestivePush #ad,9196,399,45
+155,Instagram,2026-11-13,https://example.com/p/155/774,Urban Explorer Kit #FestivePush #ad,7852,335,17
+155,Instagram,2026-06-30,https://example.com/p/155/775,Urban Explorer Kit #SummerSale #ad,11036,813,45
+155,Instagram,2026-06-25,https://example.com/p/155/776,Urban Explorer Kit #SummerSale #ad,21096,900,82
+155,Instagram,2026-05-15,https://example.com/p/155/777,Urban Explorer Kit #SummerSale #ad,21806,1402,143
+155,Instagram,2026-03-28,https://example.com/p/155/778,Urban Explorer Kit #SpringRefresh #ad,22065,936,64
+155,Instagram,2026-04-03,https://example.com/p/155/779,Urban Explorer Kit #SpringRefresh #ad,7661,425,17
+155,Instagram,2026-04-14,https://example.com/p/155/780,Urban Explorer Kit #SpringRefresh #ad,22991,1144,100
+156,Instagram,2026-05-31,https://example.com/p/156/781,Healthy Snacks #SummerSale #ad,15813,431,44
+156,Instagram,2026-06-25,https://example.com/p/156/782,Healthy Snacks #SummerSale #ad,10281,425,30
+156,Instagram,2026-09-17,https://example.com/p/156/783,Healthy Snacks #FestivePush #ad,19862,761,27
+156,Instagram,2026-03-19,https://example.com/p/156/784,Gourmet Box #SpringRefresh #ad,8545,387,35
+156,Instagram,2026-03-10,https://example.com/p/156/785,Gourmet Box #SpringRefresh #ad,15174,436,32
+157,Instagram,2026-10-10,https://example.com/p/157/786,Smart Home Hub #FestivePush #ad,3365,264,25
+157,Instagram,2026-11-08,https://example.com/p/157/787,Smart Home Hub #FestivePush #ad,7551,474,37
+157,Instagram,2026-10-08,https://example.com/p/157/788,Smart Home Hub #FestivePush #ad,3365,183,18
+157,Instagram,2026-05-24,https://example.com/p/157/789,Gadget Pro X #SummerSale #ad,2868,218,20
+157,Instagram,2026-07-03,https://example.com/p/157/790,Gadget Pro X #SummerSale #ad,2954,233,25
+158,Instagram,2026-11-04,https://example.com/p/158/791,Smart Home Hub #FestivePush #ad,13118,1209,137
+158,Instagram,2026-10-27,https://example.com/p/158/792,Smart Home Hub #FestivePush #ad,6819,654,52
+158,Instagram,2026-10-20,https://example.com/p/158/793,Smart Home Hub #FestivePush #ad,9196,810,50
+158,Instagram,2026-10-25,https://example.com/p/158/794,Smart Home Hub #FestivePush #ad,14485,1440,146
+159,Instagram,2026-07-10,https://example.com/p/159/795,Healthy Snacks #SummerSale #ad,168735,8420,576
+159,Instagram,2026-06-07,https://example.com/p/159/796,Healthy Snacks #SummerSale #ad,142924,5664,669
+159,Instagram,2026-07-12,https://example.com/p/159/797,Healthy Snacks #SummerSale #ad,207978,8428,350
+159,Instagram,2026-10-19,https://example.com/p/159/798,Healthy Snacks #FestivePush #ad,206933,8978,737
+159,Instagram,2026-11-02,https://example.com/p/159/799,Healthy Snacks #FestivePush #ad,203879,8536,291
+160,Instagram,2026-10-20,https://example.com/p/160/800,Makeup Essentials #FestivePush #ad,10454,886,86
+160,Instagram,2026-09-30,https://example.com/p/160/801,Makeup Essentials #FestivePush #ad,15282,781,25
+160,Instagram,2026-11-14,https://example.com/p/160/802,Makeup Essentials #FestivePush #ad,15660,878,99
+160,Instagram,2026-10-29,https://example.com/p/160/803,Makeup Essentials #FestivePush #ad,5315,406,13
+160,Instagram,2026-04-26,https://example.com/p/160/804,Makeup Essentials #SpringRefresh #ad,11832,986,78
+160,Instagram,2026-04-14,https://example.com/p/160/805,Makeup Essentials #SpringRefresh #ad,9511,529,52
+161,Instagram,2026-04-08,https://example.com/p/161/806,Smart Home Hub #SpringRefresh #ad,9383,489,40
+161,Instagram,2026-11-05,https://example.com/p/161/807,Smart Home Hub #FestivePush #ad,9526,496,47
+161,Instagram,2026-10-10,https://example.com/p/161/808,Smart Home Hub #FestivePush #ad,4503,285,9
+161,Instagram,2026-05-26,https://example.com/p/161/809,Smart Home Hub #SummerSale #ad,4674,218,11
+162,YouTube,2026-10-17,https://example.com/p/162/810,Yoga Mat #FestivePush #ad,28559,1699,184
+162,YouTube,2026-10-03,https://example.com/p/162/811,Yoga Mat #FestivePush #ad,50210,2501,138
+162,YouTube,2026-10-01,https://example.com/p/162/812,Yoga Mat #FestivePush #ad,19249,1171,51
+162,YouTube,2026-10-09,https://example.com/p/162/813,Yoga Mat #FestivePush #ad,16305,1297,85
+162,YouTube,2026-03-11,https://example.com/p/162/814,Pro-Fit Tracker #SpringRefresh #ad,18652,1259,77
+162,YouTube,2026-04-13,https://example.com/p/162/815,Pro-Fit Tracker #SpringRefresh #ad,19221,1360,84
+162,YouTube,2026-04-20,https://example.com/p/162/816,Pro-Fit Tracker #SpringRefresh #ad,37884,2358,273
+162,YouTube,2026-03-27,https://example.com/p/162/817,Pro-Fit Tracker #SpringRefresh #ad,34472,2680,175
+163,Instagram,2026-05-29,https://example.com/p/163/818,Urban Explorer Kit #SummerSale #ad,141910,5828,664
+164,Twitter,2026-06-29,https://example.com/p/164/819,Gourmet Box #SummerSale #ad,4726,246,19
+164,Twitter,2026-07-12,https://example.com/p/164/820,Gourmet Box #SummerSale #ad,2499,193,21
+164,Twitter,2026-06-02,https://example.com/p/164/821,Gourmet Box #SummerSale #ad,5736,267,17
+164,Twitter,2026-05-16,https://example.com/p/164/822,Gourmet Box #SummerSale #ad,4636,214,7
+164,Twitter,2026-10-17,https://example.com/p/164/823,Gourmet Box #FestivePush #ad,7031,387,35
+165,Facebook,2026-09-23,https://example.com/p/165/824,Travel Pack #FestivePush #ad,27546,1676,146
+165,Facebook,2026-10-10,https://example.com/p/165/825,Travel Pack #FestivePush #ad,19530,1167,71
+165,Facebook,2026-03-02,https://example.com/p/165/826,Travel Pack #SpringRefresh #ad,12081,611,30
+165,Facebook,2026-05-18,https://example.com/p/165/827,Urban Explorer Kit #SummerSale #ad,20131,1099,61
+165,Facebook,2026-07-12,https://example.com/p/165/828,Urban Explorer Kit #SummerSale #ad,27000,1399,87
+166,Instagram,2026-03-17,https://example.com/p/166/829,Makeup Essentials #SpringRefresh #ad,14812,1823,167
+166,Instagram,2026-09-23,https://example.com/p/166/830,Makeup Essentials #FestivePush #ad,12273,1440,93
+166,Instagram,2026-05-22,https://example.com/p/166/831,Makeup Essentials #SummerSale #ad,15134,1617,54
+166,Instagram,2026-05-27,https://example.com/p/166/832,Makeup Essentials #SummerSale #ad,15850,1520,58
+166,Instagram,2026-07-13,https://example.com/p/166/833,Makeup Essentials #SummerSale #ad,9159,771,68
+166,Instagram,2026-05-26,https://example.com/p/166/834,Makeup Essentials #SummerSale #ad,8972,738,46
+167,YouTube,2026-03-07,https://example.com/p/167/835,Gadget Pro X #SpringRefresh #ad,2483,265,20
+167,YouTube,2026-04-23,https://example.com/p/167/836,Gadget Pro X #SpringRefresh #ad,3213,280,17
+167,YouTube,2026-04-18,https://example.com/p/167/837,Gadget Pro X #SpringRefresh #ad,4284,541,44
+167,YouTube,2026-03-05,https://example.com/p/167/838,Gadget Pro X #SpringRefresh #ad,4604,546,34
+167,YouTube,2026-09-19,https://example.com/p/167/839,Smart Home Hub #FestivePush #ad,3269,369,36
+167,YouTube,2026-10-31,https://example.com/p/167/840,Smart Home Hub #FestivePush #ad,1486,175,19
+167,YouTube,2026-11-11,https://example.com/p/167/841,Smart Home Hub #FestivePush #ad,1381,175,10
+167,YouTube,2026-06-20,https://example.com/p/167/842,Smart Home Hub #SummerSale #ad,3338,280,14
+168,YouTube,2026-06-08,https://example.com/p/168/843,Gadget Pro X #SummerSale #ad,24799,1386,66
+168,YouTube,2026-06-05,https://example.com/p/168/844,Gadget Pro X #SummerSale #ad,26409,1951,225
+168,YouTube,2026-05-20,https://example.com/p/168/845,Gadget Pro X #SummerSale #ad,38736,2497,103
+168,YouTube,2026-05-17,https://example.com/p/168/846,Gadget Pro X #SummerSale #ad,61899,4353,230
+168,YouTube,2026-11-06,https://example.com/p/168/847,Gadget Pro X #FestivePush #ad,50360,2706,216
+168,YouTube,2026-09-15,https://example.com/p/168/848,Gadget Pro X #FestivePush #ad,57501,4301,498
+169,Instagram,2026-04-01,https://example.com/p/169/849,Healthy Snacks #SpringRefresh #ad,22102,1241,142
+169,Instagram,2026-04-25,https://example.com/p/169/850,Healthy Snacks #SpringRefresh #ad,27897,1467,50
+169,Instagram,2026-03-10,https://example.com/p/169/851,Healthy Snacks #SpringRefresh #ad,23383,1383,155
+169,Instagram,2026-09-22,https://example.com/p/169/852,Healthy Snacks #FestivePush #ad,12903,603,61
+169,Instagram,2026-10-21,https://example.com/p/169/853,Healthy Snacks #FestivePush #ad,14113,814,40
+169,Instagram,2026-10-18,https://example.com/p/169/854,Healthy Snacks #FestivePush #ad,29572,1191,81
+169,Instagram,2026-07-11,https://example.com/p/169/855,Healthy Snacks #SummerSale #ad,10856,626,60
+169,Instagram,2026-06-20,https://example.com/p/169/856,Healthy Snacks #SummerSale #ad,30596,1879,60
+169,Instagram,2026-05-20,https://example.com/p/169/857,Healthy Snacks #SummerSale #ad,21284,1098,101
+169,Instagram,2026-06-03,https://example.com/p/169/858,Healthy Snacks #SummerSale #ad,14316,930,75
+170,Instagram,2026-11-13,https://example.com/p/170/859,Pro-Fit Tracker #FestivePush #ad,26116,2071,212
+170,Instagram,2026-10-20,https://example.com/p/170/860,Pro-Fit Tracker #FestivePush #ad,22142,1518,80
+170,Instagram,2026-11-13,https://example.com/p/170/861,Pro-Fit Tracker #FestivePush #ad,14186,1013,100
+170,Instagram,2026-05-16,https://example.com/p/170/862,Yoga Mat #SummerSale #ad,23897,1351,84
+170,Instagram,2026-06-27,https://example.com/p/170/863,Yoga Mat #SummerSale #ad,24035,2221,195
+170,Instagram,2026-06-05,https://example.com/p/170/864,Yoga Mat #SummerSale #ad,30182,2097,245
+170,Instagram,2026-06-02,https://example.com/p/170/865,Yoga Mat #SummerSale #ad,11813,898,90
+171,Facebook,2026-11-09,https://example.com/p/171/866,Smart Home Hub #FestivePush #ad,5637,299,14
+171,Facebook,2026-06-20,https://example.com/p/171/867,Smart Home Hub #SummerSale #ad,4542,298,32
+171,Facebook,2026-04-24,https://example.com/p/171/868,Gadget Pro X #SpringRefresh #ad,5784,406,21
+171,Facebook,2026-04-26,https://example.com/p/171/869,Gadget Pro X #SpringRefresh #ad,5126,321,10
+172,YouTube,2026-07-06,https://example.com/p/172/870,Healthy Snacks #SummerSale #ad,32293,1327,125
+172,YouTube,2026-06-07,https://example.com/p/172/871,Healthy Snacks #SummerSale #ad,23777,838,60
+172,YouTube,2026-06-05,https://example.com/p/172/872,Healthy Snacks #SummerSale #ad,58758,3493,376
+172,YouTube,2026-06-07,https://example.com/p/172/873,Healthy Snacks #SummerSale #ad,44757,2716,323
+172,YouTube,2026-09-27,https://example.com/p/172/874,Healthy Snacks #FestivePush #ad,42508,2460,162
+172,YouTube,2026-10-30,https://example.com/p/172/875,Healthy Snacks #FestivePush #ad,22617,1169,97
+172,YouTube,2026-10-06,https://example.com/p/172/876,Healthy Snacks #FestivePush #ad,40213,2227,215
+173,Twitter,2026-04-08,https://example.com/p/173/877,Gourmet Box #SpringRefresh #ad,9846,1498,51
+173,Twitter,2026-04-08,https://example.com/p/173/878,Gourmet Box #SpringRefresh #ad,15482,2182,92
+173,Twitter,2026-04-05,https://example.com/p/173/879,Gourmet Box #SpringRefresh #ad,5440,540,45
+173,Twitter,2026-10-01,https://example.com/p/173/880,Healthy Snacks #FestivePush #ad,19481,2682,89
+173,Twitter,2026-10-24,https://example.com/p/173/881,Healthy Snacks #FestivePush #ad,13635,1359,155
+173,Twitter,2026-10-01,https://example.com/p/173/882,Healthy Snacks #FestivePush #ad,15591,2678,269
+173,Twitter,2026-06-15,https://example.com/p/173/883,Healthy Snacks #SummerSale #ad,8078,1369,47
+173,Twitter,2026-05-18,https://example.com/p/173/884,Healthy Snacks #SummerSale #ad,9898,1086,118
+173,Twitter,2026-06-03,https://example.com/p/173/885,Healthy Snacks #SummerSale #ad,18683,2743,321
+174,Instagram,2026-11-05,https://example.com/p/174/886,Urban Explorer Kit #FestivePush #ad,19499,1462,168
+174,Instagram,2026-10-27,https://example.com/p/174/887,Urban Explorer Kit #FestivePush #ad,18572,1006,57
+174,Instagram,2026-11-08,https://example.com/p/174/888,Urban Explorer Kit #FestivePush #ad,11204,699,72
+174,Instagram,2026-09-30,https://example.com/p/174/889,Urban Explorer Kit #FestivePush #ad,28140,2021,225
+174,Instagram,2026-07-12,https://example.com/p/174/890,Travel Pack #SummerSale #ad,20848,1508,117
+174,Instagram,2026-04-22,https://example.com/p/174/891,Travel Pack #SpringRefresh #ad,16611,1390,44
+174,Instagram,2026-03-10,https://example.com/p/174/892,Travel Pack #SpringRefresh #ad,18855,1062,67
+175,YouTube,2026-05-19,https://example.com/p/175/893,Yoga Mat #SummerSale #ad,9252,734,82
+175,YouTube,2026-07-12,https://example.com/p/175/894,Yoga Mat #SummerSale #ad,4658,374,38
+175,YouTube,2026-06-19,https://example.com/p/175/895,Yoga Mat #SummerSale #ad,7027,424,31
+176,Facebook,2026-11-09,https://example.com/p/176/896,Skincare Set #FestivePush #ad,7539,475,36
+176,Facebook,2026-06-20,https://example.com/p/176/897,Makeup Essentials #SummerSale #ad,3991,252,19
+177,Facebook,2026-05-19,https://example.com/p/177/898,Travel Pack #SummerSale #ad,44219,1919,213
+177,Facebook,2026-07-09,https://example.com/p/177/899,Travel Pack #SummerSale #ad,62275,2798,300
+177,Facebook,2026-06-17,https://example.com/p/177/900,Travel Pack #SummerSale #ad,49630,1885,177
+177,Facebook,2026-11-13,https://example.com/p/177/901,Urban Explorer Kit #FestivePush #ad,139077,7916,865
+177,Facebook,2026-09-30,https://example.com/p/177/902,Urban Explorer Kit #FestivePush #ad,88939,3217,322
+177,Facebook,2026-03-28,https://example.com/p/177/903,Urban Explorer Kit #SpringRefresh #ad,94532,3235,122
+177,Facebook,2026-03-24,https://example.com/p/177/904,Urban Explorer Kit #SpringRefresh #ad,139506,6587,344
+177,Facebook,2026-04-16,https://example.com/p/177/905,Urban Explorer Kit #SpringRefresh #ad,85462,4370,379
+177,Facebook,2026-03-18,https://example.com/p/177/906,Urban Explorer Kit #SpringRefresh #ad,51203,1627,190
+178,Instagram,2026-10-15,https://example.com/p/178/907,Makeup Essentials #FestivePush #ad,10766,880,55
+178,Instagram,2026-11-14,https://example.com/p/178/908,Makeup Essentials #FestivePush #ad,12144,979,42
+178,Instagram,2026-09-26,https://example.com/p/178/909,Makeup Essentials #FestivePush #ad,20402,1585,133
+178,Instagram,2026-06-08,https://example.com/p/178/910,Skincare Set #SummerSale #ad,8285,798,63
+178,Instagram,2026-07-09,https://example.com/p/178/911,Skincare Set #SummerSale #ad,12421,1100,70
+179,YouTube,2026-07-08,https://example.com/p/179/912,Makeup Essentials #SummerSale #ad,18565,1004,41
+179,YouTube,2026-05-29,https://example.com/p/179/913,Makeup Essentials #SummerSale #ad,33574,1408,72
+180,Instagram,2026-10-24,https://example.com/p/180/914,Gourmet Box #FestivePush #ad,15341,451,14
+180,Instagram,2026-10-04,https://example.com/p/180/915,Gourmet Box #FestivePush #ad,31268,1012,110
+180,Instagram,2026-03-14,https://example.com/p/180/916,Healthy Snacks #SpringRefresh #ad,9374,395,31
+180,Instagram,2026-03-08,https://example.com/p/180/917,Healthy Snacks #SpringRefresh #ad,11508,474,22
+180,Instagram,2026-06-05,https://example.com/p/180/918,Gourmet Box #SummerSale #ad,28432,701,44
+180,Instagram,2026-06-01,https://example.com/p/180/919,Gourmet Box #SummerSale #ad,29264,720,54
+180,Instagram,2026-06-01,https://example.com/p/180/920,Gourmet Box #SummerSale #ad,30656,1124,117
+181,Twitter,2026-06-18,https://example.com/p/181/921,Yoga Mat #SummerSale #ad,14081,874,71
+181,Twitter,2026-06-12,https://example.com/p/181/922,Yoga Mat #SummerSale #ad,7566,568,18
+181,Twitter,2026-07-01,https://example.com/p/181/923,Yoga Mat #SummerSale #ad,13151,973,61
+181,Twitter,2026-03-13,https://example.com/p/181/924,Yoga Mat #SpringRefresh #ad,10180,745,29
+181,Twitter,2026-03-09,https://example.com/p/181/925,Yoga Mat #SpringRefresh #ad,9047,601,48
+181,Twitter,2026-03-28,https://example.com/p/181/926,Yoga Mat #SpringRefresh #ad,16430,1095,66
+181,Twitter,2026-10-01,https://example.com/p/181/927,Yoga Mat #FestivePush #ad,11751,609,72
+181,Twitter,2026-09-28,https://example.com/p/181/928,Yoga Mat #FestivePush #ad,8778,403,26
+181,Twitter,2026-09-29,https://example.com/p/181/929,Yoga Mat #FestivePush #ad,7673,367,19
+181,Twitter,2026-11-06,https://example.com/p/181/930,Yoga Mat #FestivePush #ad,21987,1360,148
+182,Instagram,2026-06-30,https://example.com/p/182/931,Healthy Snacks #SummerSale #ad,16313,1347,71
+182,Instagram,2026-06-12,https://example.com/p/182/932,Healthy Snacks #SummerSale #ad,9451,478,29
+182,Instagram,2026-04-01,https://example.com/p/182/933,Healthy Snacks #SpringRefresh #ad,5268,446,16
+182,Instagram,2026-03-07,https://example.com/p/182/934,Healthy Snacks #SpringRefresh #ad,18352,1347,71
+182,Instagram,2026-04-02,https://example.com/p/182/935,Healthy Snacks #SpringRefresh #ad,12284,843,50
+182,Instagram,2026-04-01,https://example.com/p/182/936,Healthy Snacks #SpringRefresh #ad,5942,457,16
+183,Instagram,2026-10-28,https://example.com/p/183/937,Skincare Set #FestivePush #ad,49928,1834,106
+183,Instagram,2026-11-02,https://example.com/p/183/938,Skincare Set #FestivePush #ad,36549,1947,140
+183,Instagram,2026-10-14,https://example.com/p/183/939,Skincare Set #FestivePush #ad,46517,1730,139
+183,Instagram,2026-06-17,https://example.com/p/183/940,Makeup Essentials #SummerSale #ad,47901,2770,119
+184,Twitter,2026-03-23,https://example.com/p/184/941,Gourmet Box #SpringRefresh #ad,10327,1099,129
+184,Twitter,2026-03-12,https://example.com/p/184/942,Gourmet Box #SpringRefresh #ad,6962,715,66
+184,Twitter,2026-06-01,https://example.com/p/184/943,Healthy Snacks #SummerSale #ad,11684,1339,100
+184,Twitter,2026-06-03,https://example.com/p/184/944,Healthy Snacks #SummerSale #ad,20137,2247,184
+184,Twitter,2026-10-02,https://example.com/p/184/945,Gourmet Box #FestivePush #ad,6770,447,30
+184,Twitter,2026-10-19,https://example.com/p/184/946,Gourmet Box #FestivePush #ad,24172,1704,185
+185,YouTube,2026-06-28,https://example.com/p/185/947,Yoga Mat #SummerSale #ad,16233,1323,126
+185,YouTube,2026-06-15,https://example.com/p/185/948,Yoga Mat #SummerSale #ad,26771,1969,184
+185,YouTube,2026-06-25,https://example.com/p/185/949,Yoga Mat #SummerSale #ad,28661,1690,59
+185,YouTube,2026-06-01,https://example.com/p/185/950,Yoga Mat #SummerSale #ad,20618,1031,82
+186,YouTube,2026-03-18,https://example.com/p/186/951,Travel Pack #SpringRefresh #ad,10627,713,73
+186,YouTube,2026-04-16,https://example.com/p/186/952,Travel Pack #SpringRefresh #ad,15246,1153,103
+186,YouTube,2026-04-09,https://example.com/p/186/953,Travel Pack #SpringRefresh #ad,10766,703,38
+186,YouTube,2026-03-08,https://example.com/p/186/954,Travel Pack #SpringRefresh #ad,28112,2145,243
+186,YouTube,2026-07-07,https://example.com/p/186/955,Urban Explorer Kit #SummerSale #ad,22856,1460,91
+186,YouTube,2026-06-13,https://example.com/p/186/956,Urban Explorer Kit #SummerSale #ad,20670,1683,96
+186,YouTube,2026-05-25,https://example.com/p/186/957,Urban Explorer Kit #SummerSale #ad,11315,798,41
+187,Facebook,2026-04-28,https://example.com/p/187/958,Healthy Snacks #SpringRefresh #ad,86755,3243,134
+187,Facebook,2026-03-03,https://example.com/p/187/959,Healthy Snacks #SpringRefresh #ad,106427,3441,369
+187,Facebook,2026-03-13,https://example.com/p/187/960,Healthy Snacks #SpringRefresh #ad,69608,1694,171
+187,Facebook,2026-11-12,https://example.com/p/187/961,Gourmet Box #FestivePush #ad,80930,2803,244
+187,Facebook,2026-09-21,https://example.com/p/187/962,Gourmet Box #FestivePush #ad,85568,1943,60
+187,Facebook,2026-05-22,https://example.com/p/187/963,Healthy Snacks #SummerSale #ad,120439,4275,201
+187,Facebook,2026-07-14,https://example.com/p/187/964,Healthy Snacks #SummerSale #ad,39908,850,66
+187,Facebook,2026-06-05,https://example.com/p/187/965,Healthy Snacks #SummerSale #ad,94823,3646,258
+187,Facebook,2026-05-19,https://example.com/p/187/966,Healthy Snacks #SummerSale #ad,122222,3658,125
+188,Instagram,2026-03-14,https://example.com/p/188/967,Travel Pack #SpringRefresh #ad,44963,3536,324
+188,Instagram,2026-04-04,https://example.com/p/188/968,Travel Pack #SpringRefresh #ad,20658,1374,128
+188,Instagram,2026-04-15,https://example.com/p/188/969,Travel Pack #SpringRefresh #ad,26952,1478,79
+188,Instagram,2026-04-26,https://example.com/p/188/970,Travel Pack #SpringRefresh #ad,65159,4656,309
+188,Instagram,2026-05-18,https://example.com/p/188/971,Travel Pack #SummerSale #ad,62912,2906,208
+188,Instagram,2026-11-02,https://example.com/p/188/972,Urban Explorer Kit #FestivePush #ad,68312,4129,413
+189,Instagram,2026-06-11,https://example.com/p/189/973,Gourmet Box #SummerSale #ad,34465,3096,102
+189,Instagram,2026-05-23,https://example.com/p/189/974,Gourmet Box #SummerSale #ad,40955,3221,102
+189,Instagram,2026-05-31,https://example.com/p/189/975,Gourmet Box #SummerSale #ad,54685,6130,679
+189,Instagram,2026-06-25,https://example.com/p/189/976,Gourmet Box #SummerSale #ad,46966,3417,250
+189,Instagram,2026-03-28,https://example.com/p/189/977,Gourmet Box #SpringRefresh #ad,30861,2499,167
+189,Instagram,2026-04-05,https://example.com/p/189/978,Gourmet Box #SpringRefresh #ad,27388,2782,330
+189,Instagram,2026-03-06,https://example.com/p/189/979,Gourmet Box #SpringRefresh #ad,20563,2449,269
+189,Instagram,2026-09-19,https://example.com/p/189/980,Healthy Snacks #FestivePush #ad,27860,2919,301
+189,Instagram,2026-11-04,https://example.com/p/189/981,Healthy Snacks #FestivePush #ad,50360,4900,342
+189,Instagram,2026-10-14,https://example.com/p/189/982,Healthy Snacks #FestivePush #ad,26054,2343,101
+189,Instagram,2026-10-06,https://example.com/p/189/983,Healthy Snacks #FestivePush #ad,34664,2926,348
+190,Instagram,2026-03-13,https://example.com/p/190/984,Travel Pack #SpringRefresh #ad,14960,1003,60
+190,Instagram,2026-03-28,https://example.com/p/190/985,Travel Pack #SpringRefresh #ad,17085,1246,49
+190,Instagram,2026-03-30,https://example.com/p/190/986,Travel Pack #SpringRefresh #ad,10754,765,39
+190,Instagram,2026-05-21,https://example.com/p/190/987,Urban Explorer Kit #SummerSale #ad,6221,552,62
+190,Instagram,2026-06-18,https://example.com/p/190/988,Urban Explorer Kit #SummerSale #ad,13105,1023,98
+190,Instagram,2026-11-13,https://example.com/p/190/989,Travel Pack #FestivePush #ad,11054,774,81
+190,Instagram,2026-09-21,https://example.com/p/190/990,Travel Pack #FestivePush #ad,15045,1458,76
+191,Instagram,2026-06-08,https://example.com/p/191/991,Skincare Set #SummerSale #ad,3973,271,10
+192,Instagram,2026-05-15,https://example.com/p/192/992,Gourmet Box #SummerSale #ad,40909,1833,207
+192,Instagram,2026-05-15,https://example.com/p/192/993,Gourmet Box #SummerSale #ad,89398,3846,423
+192,Instagram,2026-05-30,https://example.com/p/192/994,Gourmet Box #SummerSale #ad,26998,1027,75
+192,Instagram,2026-03-15,https://example.com/p/192/995,Healthy Snacks #SpringRefresh #ad,88913,3602,405
+192,Instagram,2026-03-20,https://example.com/p/192/996,Healthy Snacks #SpringRefresh #ad,72875,4340,369
+192,Instagram,2026-04-01,https://example.com/p/192/997,Healthy Snacks #SpringRefresh #ad,36488,1923,158
+192,Instagram,2026-04-05,https://example.com/p/192/998,Healthy Snacks #SpringRefresh #ad,68797,2292,86
+193,YouTube,2026-06-01,https://example.com/p/193/999,Healthy Snacks #SummerSale #ad,59007,3745,335
+193,YouTube,2026-06-28,https://example.com/p/193/1000,Healthy Snacks #SummerSale #ad,73134,6675,289
+193,YouTube,2026-07-07,https://example.com/p/193/1001,Healthy Snacks #SummerSale #ad,73270,5026,268
+193,YouTube,2026-10-23,https://example.com/p/193/1002,Gourmet Box #FestivePush #ad,76229,5074,284
+193,YouTube,2026-09-23,https://example.com/p/193/1003,Gourmet Box #FestivePush #ad,92755,8895,482
+193,YouTube,2026-10-22,https://example.com/p/193/1004,Gourmet Box #FestivePush #ad,88245,5247,620
+193,YouTube,2026-10-25,https://example.com/p/193/1005,Gourmet Box #FestivePush #ad,27483,2339,221
+193,YouTube,2026-04-06,https://example.com/p/193/1006,Gourmet Box #SpringRefresh #ad,80281,6034,296
+193,YouTube,2026-04-27,https://example.com/p/193/1007,Gourmet Box #SpringRefresh #ad,27797,2066,75
+194,Facebook,2026-03-04,https://example.com/p/194/1008,Gadget Pro X #SpringRefresh #ad,21818,1164,123
+194,Facebook,2026-05-25,https://example.com/p/194/1009,Smart Home Hub #SummerSale #ad,28321,1510,58
+194,Facebook,2026-07-09,https://example.com/p/194/1010,Smart Home Hub #SummerSale #ad,7900,427,47
+194,Facebook,2026-10-25,https://example.com/p/194/1011,Smart Home Hub #FestivePush #ad,19830,1162,128
+194,Facebook,2026-10-08,https://example.com/p/194/1012,Smart Home Hub #FestivePush #ad,13179,456,43
+194,Facebook,2026-11-04,https://example.com/p/194/1013,Smart Home Hub #FestivePush #ad,13954,562,20
+194,Facebook,2026-11-02,https://example.com/p/194/1014,Smart Home Hub #FestivePush #ad,29088,1656,159
+195,YouTube,2026-10-04,https://example.com/p/195/1015,Gadget Pro X #FestivePush #ad,17946,936,34
+195,YouTube,2026-09-23,https://example.com/p/195/1016,Gadget Pro X #FestivePush #ad,60866,2946,279
+195,YouTube,2026-03-15,https://example.com/p/195/1017,Gadget Pro X #SpringRefresh #ad,43856,2244,206
+195,YouTube,2026-03-13,https://example.com/p/195/1018,Gadget Pro X #SpringRefresh #ad,44936,2530,206
+195,YouTube,2026-03-24,https://example.com/p/195/1019,Gadget Pro X #SpringRefresh #ad,47709,2119,183
+195,YouTube,2026-04-17,https://example.com/p/195/1020,Gadget Pro X #SpringRefresh #ad,29927,1245,119
+195,YouTube,2026-05-15,https://example.com/p/195/1021,Gadget Pro X #SummerSale #ad,33299,1662,105
+195,YouTube,2026-06-29,https://example.com/p/195/1022,Gadget Pro X #SummerSale #ad,33514,1697,149
+195,YouTube,2026-06-12,https://example.com/p/195/1023,Gadget Pro X #SummerSale #ad,24061,958,77
+196,YouTube,2026-06-27,https://example.com/p/196/1024,Gourmet Box #SummerSale #ad,72812,3581,144
+196,YouTube,2026-06-24,https://example.com/p/196/1025,Gourmet Box #SummerSale #ad,29611,1164,120
+197,Instagram,2026-05-15,https://example.com/p/197/1026,Skincare Set #SummerSale #ad,59563,2571,145
+197,Instagram,2026-04-06,https://example.com/p/197/1027,Makeup Essentials #SpringRefresh #ad,55133,3145,338
+197,Instagram,2026-04-16,https://example.com/p/197/1028,Makeup Essentials #SpringRefresh #ad,36821,2489,143
+197,Instagram,2026-10-11,https://example.com/p/197/1029,Skincare Set #FestivePush #ad,22932,1631,119
+198,YouTube,2026-09-23,https://example.com/p/198/1030,Skincare Set #FestivePush #ad,54923,2362,216
+198,YouTube,2026-09-18,https://example.com/p/198/1031,Skincare Set #FestivePush #ad,41551,1665,99
+198,YouTube,2026-11-06,https://example.com/p/198/1032,Skincare Set #FestivePush #ad,43763,2204,233
+199,Twitter,2026-09-19,https://example.com/p/199/1033,Travel Pack #FestivePush #ad,5938,370,14
+199,Twitter,2026-09-15,https://example.com/p/199/1034,Travel Pack #FestivePush #ad,14405,1134,112
+200,YouTube,2026-10-08,https://example.com/p/200/1035,Gourmet Box #FestivePush #ad,54838,1397,65
+200,YouTube,2026-09-29,https://example.com/p/200/1036,Gourmet Box #FestivePush #ad,50812,1550,126
+200,YouTube,2026-05-31,https://example.com/p/200/1037,Gourmet Box #SummerSale #ad,73472,2952,352
+200,YouTube,2026-06-29,https://example.com/p/200/1038,Gourmet Box #SummerSale #ad,149715,6010,457
+200,YouTube,2026-05-25,https://example.com/p/200/1039,Gourmet Box #SummerSale #ad,164186,6681,608
+200,YouTube,2026-06-19,https://example.com/p/200/1040,Gourmet Box #SummerSale #ad,86589,3871,422

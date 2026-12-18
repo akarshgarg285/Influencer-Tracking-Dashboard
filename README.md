@@ -43,6 +43,32 @@ Click **Upload Your File (.xlsx)** and upload an Excel workbook with these four 
 | `tracking_data` | `Source`, `Campaign`, `Influencer_ID`, `User_ID`, `Product`, `Date`, `Orders`, `Revenue` |
 | `payouts` | `Influencer_ID`, `Basis`, `Rate`, `Orders`, `Total_Payout` |
 
+## SQL & EDA analysis
+
+[`analysis/`](analysis/) adds an analyst's view of the same 4-table schema.
+
+- **[`queries.sql`](analysis/queries.sql):** 7 SQLite queries using joins, CTEs, correlated subqueries, `CASE` bucketing and window functions (`RANK`, `NTILE`, `LAG`, running `SUM() OVER`). They cover:
+  - campaign scorecard
+  - platform efficiency
+  - top creators per platform
+  - week-over-week revenue
+  - follower tiers
+  - spend concentration
+  - product mix
+- **[`influencer_sql_eda.ipynb`](analysis/influencer_sql_eda.ipynb):** loads the data into SQLite, then covers:
+  - data-quality checks (nulls, duplicates, orphan keys)
+  - runs every query, plus EDA on distributions, outliers and correlations
+  - findings and limitations
+- **[`generate_sample_data.py`](analysis/generate_sample_data.py):** seeded generator for a synthetic dataset (200 creators, ~4,900 order records). It writes `data/influencer_campaigns.xlsx`, which you can also upload to the dashboard.
+
+Headline result on the simulated data: the bottom ROAS quartile of creators takes **27% of spend but drives 7% of revenue**, and the top quartile drives 46%.
+
+```bash
+pip install pandas numpy matplotlib seaborn openpyxl jupyter
+python analysis/generate_sample_data.py
+jupyter notebook analysis/influencer_sql_eda.ipynb
+```
+
 ## Metrics
 
 - **ROAS** = revenue / total payout
